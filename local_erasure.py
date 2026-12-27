@@ -23,23 +23,28 @@ names = (
 )
 
 
-def trial(seed, model, lag, spacing, noise, size):
+def trial(seed, model, lag, spacing, noise, size, height=1.0, unequal=False):
     rule = {"model": model, "stride": 1}
-    original = simulate(
-        schedule(seed, 0, lag, noise, spacing, size=size), np.zeros((size, 2)), **rule
-    )[0]
-    states = [original] + [
-        simulate(schedule(seed, 1, lag, noise, spacing, s, size), original, **rule)[0]
-        for s in (False, True)
-    ]
+
+    def train(block, switch, m):
+        pulses = schedule(seed, block, lag, noise, spacing, switch, size)
+        if unequal:
+            moved = {spacing + 24: spacing + 30, size - 24: size - 30}
+            pulses = [(t, moved.get(x, x), a) for t, x, a in pulses]
+        return simulate(pulses, m, **rule)[0]
+
+    original = train(0, False, np.zeros((size, 2)))
+    states = [original] + [train(1, s, original) for s in (False, True)]
     start = np.array([0, spacing, size // 2])
-    ix = (start[:, None] + round(6 + 0.75 * lag) + np.arange(-1, 2)) % size
+    lengths = np.array([24, 30 if unequal else 24, 24])
+    centres = start + np.rint(lengths / 4 + 0.75 * lag).astype(int)
+    ix = (centres[:, None] + np.arange(-1, 2)) % size
     patch = np.array(states)[:, ix, 0].mean(-1)
-    sites = np.r_[start, start + 24, -24] % size
+    sites = np.r_[start, start + lengths, -30 if unequal else -24] % size
     r = np.array(
         [
             [
-                response(simulate([(0, x, 1)], m, True, **rule)[1][:, sites])
+                response(simulate([(0, x, height)], m, True, **rule)[1][:, sites])
                 for x in sites
             ]
             for m in states
@@ -61,8 +66,18 @@ def trial(seed, model, lag, spacing, noise, size):
     return states, patch, r, direction, tests
 
 
-def batch(model, seeds, label, lag=12, spacing=6, noise=False, size=192):
-    data = [trial(s, model, lag, spacing, noise, size) for s in seeds]
+def batch(
+    model,
+    seeds,
+    label,
+    lag=12,
+    spacing=6,
+    noise=False,
+    size=192,
+    height=1.0,
+    unequal=False,
+):
+    data = [trial(s, model, lag, spacing, noise, size, height, unequal) for s in seeds]
     states, patch, r, d, scores = map(np.array, zip(*data))
     lower = bounds(scores)
     key = f"{model}_{label}_{lag}_{spacing}_{int(noise)}_{size}"

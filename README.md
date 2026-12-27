@@ -78,3 +78,15 @@ We found two separate reasons why changing one association can damage another. A
 Waves weaken as they travel. In one experiment we used their strength to decide when to erase a memory and when to apply it. With the sources six sites apart and a 12 ms delay, the neighbour kept about 97% of its response compared with the same amount of unrelated activity. The sites needed no extra memory. We chose the strength ranges for this experiment, and they failed at a 16 ms delay.
 
 The [notebook](NOTEBOOK.md#2026-12-27--overlapping-memories-results) explains the controls and how to generate an interactive comparison of the two sites.
+
+## Learning which waves to recognise
+
+A site now remembers two things. How strongly does it favour one direction? How strong was the slow wave when that preference grew? Keeping those memories separate lets unrelated traffic weaken a preference without making the site forget which waves to recognise.
+
+With this change, the same local rule passed the switching and neighbour-protection tests at both 12 and 16 ms. Training moved the centre of the accepted range. We still supplied the tolerance of ±12%. Two attempts to learn that width also weakened the neighbouring response. Moving the neighbour to the opposite side of the source caused interference again.
+
+The [latest notebook entry](NOTEBOOK.md#2026-12-27--learned-window-results) gives the results and instructions for generating the interactive comparison.
+
+## Where next?
+
+[The research plan](PLAN.md) starts with one ring living through a changing relationship. If A begins predicting B later and later, does the old memory move or does a second one form? The next test asks whether the ring can use that memory to respond when B is due.

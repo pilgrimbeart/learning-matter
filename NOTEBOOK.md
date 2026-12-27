@@ -2,7 +2,7 @@
 
 ## Where it stands
 
-Two local amplitude checks protect an overlapping association in the tested 12 ms geometry without additional state. One limits erasure and one limits use of stored gain. The windows are designer-supplied. Changing the lag or bringing the paths closer exposes interference. See the [latest results](#2026-12-27--overlapping-memories-results) and [open questions](QUESTIONS.md).
+Separating confidence from the learned slow-wave amplitude let the same rule pass at 12 and 16 ms. It keeps a supplied ±12% tolerance. Attempts to learn the width lost nearby direction. Moving the neighbour to the other side and switching to a farther destination still expose limits. See the [latest results](#2026-12-27--learned-window-results) and [open questions](QUESTIONS.md).
 
 ## 2026-12-26 — Starting point
 
@@ -395,3 +395,85 @@ done
 Open results/patches.html in a browser. Its graph uses the original polarity measurements and its table changes with the selected rule. It shows the 32 exploratory schedules. The numerical summaries above use the fresh schedules. The existing viewer.html still replays the earlier rules.
 
 Listening rows contain seed, switch flag, watched site index, tick, slow then fast arrivals (clockwise then reverse), pre-update memory parts and time since last clockwise slow onset in ms. Omitted ticks had no arrivals. Erasure files use state order initial, unrelated and switched. Probe axes use sources 0, offset and half the ring, their destinations 24 links ahead, then the new target 24 links behind A. Independent controls use paired and neighbour-shuffled initial training, then initial, unrelated, switched, reinforced and switched-with-reinforcement rows, each storing neighbour direction and old forward response. Numerical spot checks after code cleanup matched saved trials within 1e-12 absolute tolerance. The browser check covered eight schedules and five rule choices at 375 px width.
+
+## 2026-12-27 — Learning the amplitude windows, before trials
+
+First diagnose the earlier matched rule. Predict its single signed value moves away from the correct slow amplitude after unrelated pulses because contradictory coincidences reduce the same number used for amplitude recall. Compare central values and fraction matching a unit slow probe before and after the unrelated block on saved 10400–10527 trials, at sites 15 and 21. Check which direction of writing contributes by replaying the recorded local inputs, suppressing opposite writing only in the offline replay.
+
+## 2026-12-27 — Separate amplitude from confidence, before runs
+
+Offline replay exactly recovered the signed update within 1e-12. Against the nominal blank amplitude .96^15, 85.2% of centres matched initially at both sites. After unrelated activity only 5.5% and 7.8% matched. Suppressing only opposing writing on those recorded inputs yielded 86.7% and 85.9%. This isolates the arithmetic of the local update, without changing arriving waves.
+
+Keep the signed coincidence confidence w. Add one persistent centre c per site, initially zero. On a rise in |w| update c by weighting the co-directed slow arrival by the newly acquired confidence divided by final confidence. On a sign flip use only the new direction. Weakening alone leaves c unchanged. Accept slow arrivals within ±12% of c for gain. When confident (|w| > .5) convert as before but regenerate at min(2, .5/c). Erase only when the arriving negative magnitude matches .5 times local c with the same relative tolerance. For blank attenuation a meeting at x estimates .96^x and the signal after x+y links has magnitude .5 × .96^y. Both window centres now come from experience. The tolerance, confidence threshold, inverse relation and cap are supplied. Predict better transfer than fixed bands at 16 ms. Probe by disrupting c while preserving w. Test whether a learned width is also necessary.
+
+Use local_erasure.py's ten criteria unchanged, 64 pulses per contact, 192 sites unless specified, matched unrelated and switched twins. Screen 0–31 including lag, noise and spacing settings in listen.py. Use 11000–11127 fresh for 12 ms, 16 ms, training noise, −6 spacing, 384 sites, ±5% probe height and unequal routes (24, 30 and 24 links, switch to a target 30 links away). Compare band_read and matched controls on common draws. Check four-arm primary margins and the independent neighbour contribution. Record all failures. Use original paired bootstrap per setting. Distinguish readout gain from memory itself.
+
+### Interventions and learning window width, before trials
+
+The centre rule passed at 12 and 16 ms but lost nearby retention at −6. Predict that a nearer patch is hit because lower-than-ideal regenerated amplitudes intersect its window. Observe local arrivals at sites 9, 15, 21 under the switch, count negative ticks in the local window at the neighbouring centre for both layouts. Separately scale c by 1.5 only at the original 3-site patch on saved fresh states, keeping confidence fixed. Compare to the same intervention six links before it, and expect a larger loss of forward gain at the patch. Check the same intervention with a whole-ring reflection.
+
+Width experiment: add one confidence-weighted variance per site, using the same fractional update as c. Test |arrival − c| ≤ 2 standard deviations, using the corresponding halved band for erasure. No minimum width except roundoff. This supplies a dimensionless multiplier but no fixed amplitude bounds. Predict narrow windows in low-noise trials, occasional broad windows from accidental arrivals, and poorer probe-height tolerance. Use screening seeds 0–31 and fresh seeds 11200–11327, with the same controls. No parameter tuning.
+
+### Before the absolute-deviation check
+
+The two-standard-deviation rule failed nearby direction retention. On the 12 ms screen at the old patch, the learned relative half-width ranged from .053 to .509 between the 10th and 90th percentiles. On the −6 layout the median at the nearby patch rose to .348 after unrelated traffic. Test whether large deviations dominate by replaying the variance contributions of arrivals differing by over 25% from the current centre (diagnostic threshold only). Expect a majority of variance from these arrivals. Also confirm a zero-variance memory still reads an identical input. If outliers dominate, try replacing squared error by absolute error, retaining the twofold multiplier, without an amplitude floor. Test all screen conditions and fresh seeds 11400–11527. No new state beyond the centre and dispersion.
+
+## 2026-12-27 — Learned window results
+
+### What was supplied and what changed
+
+The most reliable rule in this series uses two independent persistent values per site. The original signed confidence is still represented by two mutually exclusive positive parts. A third array column holds the learned centre. If the winning direction has confidence a before writing and b afterwards, with b > a, update the centre toward that direction's current slow arrival by fraction (b − a)/b. Neither forgetting alone nor silence changes it. Read and erasure use the local centre from before that tick's writing. There is no shared calibration, contact identity or lag input. A site with centre c reads between .88c and 1.12c and erases between .44c and .56c. We supplied these ratios. The existing transmission cutoff still applies.
+
+Across 128 schedules the old patch centre averaged .566 at site 15 for a 12 ms lag and .502 at site 18 for 16 ms. The corresponding mean read windows were .498–.634 and .442–.563. These are separate trials trained from blank with identical parameters. They do not demonstrate tracking a changing lag within one lifetime.
+
+### Matched results
+
+Use the original overlapping geometry, 64 pulses per contact per block, lag 12 ms except where stated, and cases defined before simulation. Each row is a mean over seeds 11000–11127. Direction is forward minus reverse integral in activity·ms. Control is the unrelated second block. The last column gives the number of positive simultaneous lower bounds out of the ten criteria in local_erasure.py.
+
+| Learned centre | Old control | Old switched | Nearby control | Nearby switched | Passed |
+|---|---:|---:|---:|---:|---:|
+| 12 ms | .0174 | −.0152 | .0243 | .0272 | 10 |
+| 16 ms | .0210 | −.0132 | .0179 | .0208 | 10 |
+| Training noise | .044 | −.003 | .051 | .052 | 10 |
+| 384 sites | .0174 | −.0152 | .0243 | .0272 | 10 |
+| Probe height .95 | .003 | −.025 | .042 | .038 | 10 |
+| Probe height 1.05 | .037 | −.001 | .006 | .011 | 10 |
+| Neighbour six sites before A | .0152 | −.0198 | .0165 | .0124 | 8 |
+| Longer neighbour and switch paths | .0345 | −.0062 | .0226 | .0238 | 9 |
+
+The 16 ms minimum bound was .0032. Fixed bands on those draws failed initial old direction, patch removal and new direction. The single-value matched rule failed nearby direction retention. The learned centre also passed the ordinary four-arm single-pair test at 12 ms (minimum bound .0450). Removing only the nearby pairing isolated a .02916 contribution after unrelated traffic and .03158 after switching. All six attribution bounds passed, including absolute old forward loss. The responses vary with probe height despite passing the signs. The exploratory 15 and 18 ms settings did not resolve all signs, nor did a four-site separation. A negative old direction means the reverse response now wins.
+
+### Intervention and limits
+
+Multiplying learned centres at the old patch by 1.5 without altering confidence reduced 12 ms A→B from 1.56208 to 1.50594. The same change six links earlier gave 1.56207. At 16 ms the corresponding values were 1.56424, 1.50692 and 1.56405. Reflected probes agreed within 1e-12. This directly tests use of the learned value.
+
+Moving just the neighbour from +6 to −6 puts its patch earlier in the erasing signal's path. At the nearby centre, zero negative ticks per trial fell in the window at +6 versus 56.75 on average at −6. Nearby memory fell from .376 to .284 there. The experiment identifies erroneous acceptance but does not isolate a unique cause of the incoming magnitude. This relocation differs from reflecting the whole apparatus. In the unequal test the new 30-link route gained direction but remained .291 activity·ms below the 24-link old destination. The raw preference criterion therefore failed.
+
+### Width experiments
+
+The extra stored statistic used the same weight f as the centre update. With prediction error e measured before updating the centre, variance became (1−f)(variance + f e²). The absolute-error variant used (1−f)(spread + f |e|). Each used twice its scale (standard deviation or absolute spread) as the read half-width, halved for erasure. Both accept exact equality at zero spread. The absolute update is a heuristic, not an exact running mean absolute deviation. The 25% diagnostic threshold never enters the rule.
+
+On the variance screen, arrivals differing by over 25% from the previous centre contributed 93.6% of summed final variance at sites 15 and 21. The variance rule failed both nearby patch and direction retention at 12 ms on seeds 11200–11327. The absolute-error rule spared the patch but missed the simultaneous direction retention bound on 11400–11527. Both missed nearby direction retention at 16 ms. These two studies used separate fresh draws. They give no evidence that one width estimator dominates on matched schedules. A robust learned width remains open.
+
+### Reproduction
+
+Use the environment above and rebuild the shared library for the new state layout. The first replay requires the matched results from the previous series. Run jobs serially.
+
+```sh
+export OPENBLAS_NUM_THREADS=1
+.venv/bin/python -m ziglang c++ -shared -fPIC -O3 ring.cpp -o ring.so
+.venv/bin/python local_erasure.py confirm matched
+.venv/bin/python amplitude_replay.py
+.venv/bin/python local_erasure.py screen adaptive spread absolute
+.venv/bin/python adaptive.py adaptive band_read matched spread absolute
+.venv/bin/python centre_test.py
+.venv/bin/python variance_check.py
+.venv/bin/python window_view.py
+.venv/bin/python check_windows.py
+```
+
+Open results/windows.html to compare the three matched rules. Its windows are averaged at the old patch centre after the first block. The browser test checks all eight settings on a narrow screen. Each erase archive follows the prior axis convention with learned centre and optional dispersion appended to the state. The same fields follow the original six columns of each recorded local tick. The baseline comparisons use paired percentile bootstrap resampling as before, 50,000 draws and seed 900. Bounds are simultaneous within a setting, not across the whole investigation.
+
+## 2026-12-27 — Next studies
+
+The [research plan](PLAN.md) proposes a changing-delay lifetime, a test of predicted response time, a smooth alternative to the hard amplitude window and mathematical predictions for the material's limits. Start with the unchanged learned-centre rule. These are proposed studies. No lifetime trials have been run.

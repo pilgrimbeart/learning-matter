@@ -5,7 +5,7 @@ from pathlib import Path
 
 import numpy as np
 
-run = ct.CDLL("./ring.so").run_observed
+run = ct.CDLL("./ring.so").run_windows
 ptr = ct.c_void_p
 run.argtypes = [
     ptr,
@@ -24,6 +24,8 @@ run.argtypes = [
     ct.c_int,
     ptr,
     ct.c_int,
+    ptr,
+    ptr,
     ptr,
 ]
 blank = np.zeros((96, 2))
@@ -52,12 +54,25 @@ def simulate(
         "band_read",
         "scaled_read",
         "matched",
+        "adaptive",
+        "spread",
+        "absolute",
     ).index(model)
     if mode and loss:
         raise ValueError("Simplifications are tested separately from loss")
     assert loss >= 0
     m = np.array(memory, dtype=np.float64, order="C", copy=True)
     size = len(m)
+    extra = {"adaptive": 1, "spread": 2, "absolute": 2}.get(model, 0)
+    stats = []
+    if extra:
+        if m.shape == (size, 2 + extra):
+            stats = [m[:, j].copy() for j in range(2, 2 + extra)]
+            m = m[:, :2].copy()
+        elif m.shape == (size, 2) and not np.any(m):
+            stats = [np.zeros(size) for _ in range(extra)]
+        else:
+            raise ValueError("Missing learned amplitude statistics")
     if size < 3 or m.shape != (size, 2) or stride <= 0 or size % stride:
         raise ValueError(
             "Expected two directions per site and a stride dividing ring size"
@@ -87,7 +102,7 @@ def simulate(
     ):
         raise ValueError("Observe valid training sites only")
     if watch.size:
-        trace = np.zeros((end, watch.size, 6))
+        trace = np.zeros((end, watch.size, 6 + extra))
     last = run(
         m.ctypes.data,
         len(t),
@@ -106,10 +121,14 @@ def simulate(
         watch.ctypes.data,
         watch.size,
         trace.ctypes.data if watch.size else None,
+        stats[0].ctypes.data if extra else None,
+        stats[1].ctypes.data if extra == 2 else None,
     )
     # Empty queues imply exact equality at later waits and after clearing.
     if not probe and last >= end - 1:
         raise TimeoutError("Nonquiet trial at requested wait")
+    if extra:
+        m = np.column_stack([m, *stats])
     return m, trace, (last - start + 1) / rate
 
 
