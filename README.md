@@ -43,4 +43,38 @@ See the [notebook](NOTEBOOK.md) for the current state and [open questions](QUEST
 
 In a simulated ring, each pulse sends fast and slow waves both ways. Where a slow wave meets a fast wave coming back, the material lets future slow waves through more easily in the slow wave’s direction. With A followed by B after 12 ms, that meeting left a small patch between them. Erasing just three sites there removed most of the learned preference. Reversing the training reversed the preference.
 
-This worked on 128 fresh schedules with shared episode boundaries. The rule keeps memory indefinitely in silence. Whether the effect survives continuous stimulation remains open. See the [experiment and results](NOTEBOOK.md#2026-12-26--results-and-reproduction).
+This worked on 128 fresh schedules with shared episode boundaries. The rule keeps memory indefinitely in silence. A follow-up on 128 fresh schedules also worked when pulses arrived without episode boundaries and travel times varied across links. Small independent timing errors actually strengthened the preference after repeated training. They spread the meetings across more sites, so nearby sites could keep learning as the centre filled up. See the [experiment and results](NOTEBOOK.md#2026-12-26--results-and-reproduction).
+
+## Watch the experiment
+
+Download [viewer.html](viewer.html) and open it in a browser. It works offline. The single pair plays at 1/200 speed. Pause near 15 ms to see where the waves meet. Choose **64 episodes** for real-time training, then try **Pulse A**. Toggle the three-site reset to see how much of the direction score survives. Reverse the order or choose shuffled training for comparison.
+
+The viewer simulates one schedule (seed 1000). The live score probes quiet copies of memory so you can test what has changed without interrupting the simulated material.
+
+## Can it change its mind?
+
+The same ring learned two pairs at once. But when A started predicting C instead of B, it kept responding strongly to B. Eventually unrelated pulses made waves circulate long enough to spoil the quiet test.
+
+We tried one extra local effect. A passing slow wave weakens existing memory, while meeting an opposing fast wave still reinforces it. On 128 fresh schedules this version favoured C over B after the switch every time. The original did so 68 times. The tradeoff is that unrelated activity also wears away useful memories. The new version could learn again after prolonged stimulation, but a normal pulse could no longer reach D on the far side.
+
+In the [viewer](viewer.html), compare **Switch · original** and **Switch · forgetting**. Choose **Jump to switch** to see the preference after learning A before B. Press **Play** to watch A begin predicting C, or **Finish** to see the final preference. Both modes use the same trial. A positive score means C responds more than B.
+
+Two simpler alternatives taught us something different. Sensitivity alone let the ring read a pattern we imposed, but training made almost every site equally sensitive. Diffusion learned a preferred direction, but less activity reached the destination than before training. The [notebook](NOTEBOOK.md) records the measurements and controls.
+
+## Can it forget selectively?
+
+A further experiment reduced the two memory values at each site to **one signed number**. Its sign tells us which direction has the advantage. The material still needs two wave speeds in the versions tested.
+
+We then let an established meeting turn the fast wave into an erasing signal. It travels back through the source and weakens older writing along its path. In 128 fresh trials, unrelated activity left about 95% of the original directional preference on average. Changing the pairing left about 4% while a distant association survived.
+
+There is a catch. An unrelated memory nearby can also be erased. The signal follows a path and has no information about who wrote the memories it encounters. Try **Switch · selective** in the [viewer](viewer.html) to compare all three rules on the same schedule. A diamond marks the erasing signal.
+
+Larger rings supported more associations when the paths favoured the same direction. Overlapping paths interfered when their directions differed. Changing the training delay changed where memory formed, but the learned response still arrived at the slow wave's travel time.
+
+## Protecting neighbouring memories
+
+We found two separate reasons why changing one association can damage another. An erasing signal can reach both memory patches. Even when the second patch survives, its probe can lose the boost it used to get from the first patch.
+
+Waves weaken as they travel. In one experiment we used their strength to decide when to erase a memory and when to apply it. With the sources six sites apart and a 12 ms delay, the neighbour kept about 97% of its response compared with the same amount of unrelated activity. The sites needed no extra memory. We chose the strength ranges for this experiment, and they failed at a 16 ms delay.
+
+The [notebook](NOTEBOOK.md#2026-12-27--overlapping-memories-results) explains the controls and how to generate an interactive comparison of the two sites.
