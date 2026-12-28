@@ -62,6 +62,22 @@ Connect two differently trained sources to opposite ends of one receiver. The ea
 
 ![Two sources and a duplicate control](sheet/race.gif)
 
+## 7. One continuous sheet
+
+A [single probe](NOTEBOOK.md#one-input-two-learned-regions) reaches two learned regions in different orders depending on its origin. Other marks also form during training. We still need a local way to compare these arrivals.
+
+![Trained and reset copies with two alternative probes](sheet/continuous.gif)
+
+## 8. Turning a wave
+
+A front [spreads around an edge](NOTEBOOK.md#how-far-can-a-front-turn) and doubles back into the shadow.
+
+![Closed and open divider](sheet/edge.gif)
+
+A second strike in a recovering sheet can start a [free spiral](NOTEBOOK.md#a-free-rotating-spiral). The first two rotate in opposite directions and persist through 80 seconds. The late strike dies out.
+
+![Two spiral directions and a late strike](sheet/spiral.gif)
+
 ## Earlier work
 
 The [one-dimensional ring](ring/README.md) explored how two events leave a directional memory where fast and slow waves meet. Its original code, viewer, notebooks and plan are together under [ring/](ring/). Run its commands from that directory. The sheet builds on the [propagation study in neuron2025](https://github.com/pilgrimbeart/neuron2025/tree/cc562f141bf6406542f180f9b9ce621aad473a73/experiments/propagation).

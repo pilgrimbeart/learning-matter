@@ -188,3 +188,51 @@ python3 relay_movie.py
 ```
 
 Matched training seeds 11, 73, 97 use axes 0° and 90°. Seeds 131, 157, 199 use 45° and 135°. Train with four paired strikes at radius 22 as in compass. Probe seed equals training seed + 40000 + angle in degrees clockwise from east. Receiver adds 50000 to probe seed for the single relay, or uses training seed + 60000 + angle for the race. Fresh pairs use left seeds 211, 223, 241, 257 respectively with axes 0°, 45°, 0°, 45°. Right seed is left + 1 and right axis is left + 90°. Add 70000 + angle to each training seed for fresh probes and 80000 + angle to left seed for the receiver. Use 5 ms steps except for 97, 199 and the last two fresh pairs at 2.5 ms. Emission noise is ±1% and each cell updates with probability 0.8 per step. Receiver races run for 4.8 s. The scripts use one pool of five workers per simulation command.
+
+## 2026-12-28 · One sheet and turning fronts
+
+Predictions before runs. Train one continuous sheet with four simultaneous points per episode, two 10 cells either side of (20,40) horizontally and two either side of (60,40) vertically. Four episodes, full recovery. No masked writing. Expect extra marks between the pairs. A single central strike (40,40) should reach the right patch first by travelling down its fast strip. A single northern strike (40,0) should favour the left. Compare swapped training and reset under identical noise. Measure first ignition times near both nominal centres and look for a collision or repeat firing, without attaching a receiver.
+
+For turning, strike the upper left edge above an opaque horizontal divider that ends 25 cells before the right edge. Expect the front to spread into the shadow, first down then west. Check a closed wall for leakage, measure the arrival gradient and repeat with a thinner time step. For a free spiral, first try an eastward conditioning front and a single further strike over the upper left part of a 121 square sheet as it recovers. Predict that a broken end may curl around the refractory wake, but sustaining rotation may fail if fuel recovers too late. Check against the first wave alone. Test several delays before changing anything in the material.
+
+Exploratory spiral runs with delays 7 and 9 s remained active through 42 s, while 11 and 13 s died. Check 9 s to 80 s at 5 and 2.5 ms, mirror the second strike vertically to reverse handedness, and repeat the 11 s failure. Measure winding of the angular flame centroid in a ring 33–37 cells from the centre from 20 s onwards. Check for any gaps in activity on that ring.
+
+The fixed ring centroid was unreliable. The angular contributions nearly cancel at times (minimum normalised magnitude 0.013 for seed 23), so unwrapping it grossly undercounts turns. Preserve the failed measure and use two separate checks, local repeated crossings at the centre and phase winding along the entire perimeter in successive six-second windows. For the edge the tip fit is diagonal and the return fit slightly beyond west. Check the full range of local headings on a fixed vertical line just below the tip and across the return arm to distinguish passing through south and west from exact collimation.
+
+Seed 11 shows an extra fork where the four training waves interact. Before attributing the timing to just the intended marks, retain only learned q inside two radius-10 discs at the nominal centres, then only outside. Expect most of the centre-probe lead to survive in the discs. The northern result could depend on incidental structure. Use identical probe noise.
+
+### One input, two learned regions
+
+![One sheet, two alternative single probes with reset controls](sheet/continuous.gif)
+
+[Measurements](sheet/continuous.csv). Rows show trained and reset copies. Each probe starts separately after full recovery. Left panels show q decrease from 0.30 (brightest at 0.08) and supplied training sites. The squares show the 3 × 3 areas over which the observer averages first ignition times. With east–west training on the left and north–south on the right, the centre probe reached the right first. The north probe reached the left first. Swapping the training sites swapped both results in every seed.
+
+| Retained memory | Centre probe, mean lead of vertically trained patch | North probe, mean lead of horizontally trained patch |
+|---|---:|---:|
+| All | 241 ms | 51 ms |
+| Only inside the two discs | 92 ms | 56 ms |
+| Only outside the discs | 142 ms | 0.3 ms |
+
+In reset sheets the absolute difference was at most 12 ms. Extra marks include a fork from interactions between pairs. Outside memory alone accounts for a substantial timing effect on the centre probe. The two ablations are separate simulations and delays need not add. No cell fired twice. A single input sufficed to change arrival order. We saw no distinct second launch or new collision at the readout. The observer still compares distant sites. Input direction and source distance both vary here.
+
+Run python3 continuous.py. Indices start at zero. Swap 0 uses the layout shown, 1 its reversed training assignment and −1 a reset. Probe RNG seed is training seed + 90000 + source y. Lead is right time minus left in seconds. As for the divider, seeds 11 and 73 use 5 ms, 97 uses 2.5 ms. Both movies show seed 11 every 100 ms.
+
+### How far can a front turn?
+
+![Closed divider versus free end](sheet/edge.gif)
+
+The earlier slow disc delayed and curved a front. Here the wave spreads into a geometric shadow around an edge, an analogue of diffraction in an excitable medium. There is no claim of oscillatory interference or reflection. A portion of the front goes east, south and then west through fresh cells.
+
+Run python3 edge.py then python3 headings.py. In an 81 × 81 sheet hold fuel at zero for rows 36–44, across all columns or only 0–55. Strike x=0 above the divider once. Over 14 s, all 2916 lower cells fired in each open trial and none in closed controls. Local least-squares slopes of first arrival time in 7 × 7 windows excluding the divider estimate direction clockwise from east. At x=56 the estimates move from 72° at y=40 to 97–99° at y=42. At x=22 the fan spans 189–191° at y=45 and 171–174° at y=50. These bracket south and west within sampling resolution. The front spreads over many directions. [Raw fits](sheet/edge.csv) use signed angles.
+
+### A free rotating spiral
+
+![Mirrored spirals and a late failed strike](sheet/spiral.gif)
+
+On an obstacle-free 121 × 121 sheet with q fixed at 0.30, ignite the left column. At 9 s strike x < 60 and y < 60 once. A broken front curls into the recovering wake. Reversing the second region to y > 60 reverses the winding. At 11 s the second strike instead produces a transient. Only the initial conditions and stimuli break symmetry. No further drive, learned q or change to the cell rule.
+
+Run python3 turning.py for the initial sweep (seed 11, 10 ms, delays 0 meaning no second strike, 7, 9, 11, 13 s). Then python3 spin_check.py and python3 winding.py. The signed delay indicates upper (+) or lower (−) strike. The GIF shows the first 40 s of seed 23 at 5 ms, sampled every 200 ms. Both handednesses and the upper strike on seed 47 at 2.5 ms stayed active through 80 s. The seed 23 late strike died by 20.2 s, and the single front by 11.2 s.
+
+[Perimeter check](sheet/winding.csv). During 20–80 s each successful run had ten rising flame passages at the centre, about 6.0–6.1 s apart. For each of ten 6 s windows take the phase of the first temporal harmonic of flame on the perimeter, then sum wrapped differences clockwise around the boundary. All ten windows had winding −1 for the upper strike and +1 for the lower. This measures handedness separately from passage count. The [original centroid metric](sheet/spin.csv) is unreliable. The simulation establishes persistence over the run only.
+
+Run python3 turns_movie.py after all simulations to regenerate the three GIFs. Run commands from sheet/ with requirements.txt installed. All use the original Sheet, independent 80% cell updates and ±1% emitted light noise.
