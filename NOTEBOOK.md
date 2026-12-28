@@ -236,3 +236,67 @@ Run python3 turning.py for the initial sweep (seed 11, 10 ms, delays 0 meaning n
 [Perimeter check](sheet/winding.csv). During 20–80 s each successful run had ten rising flame passages at the centre, about 6.0–6.1 s apart. For each of ten 6 s windows take the phase of the first temporal harmonic of flame on the perimeter, then sum wrapped differences clockwise around the boundary. All ten windows had winding −1 for the upper strike and +1 for the lower. This measures handedness separately from passage count. The [original centroid metric](sheet/spin.csv) is unreliable. The simulation establishes persistence over the run only.
 
 Run python3 turns_movie.py after all simulations to regenerate the three GIFs. Run commands from sheet/ with requirements.txt installed. All use the original Sheet, independent 80% cell updates and ±1% emitted light noise.
+
+## 2026-12-28 · Six quick tests with q alone
+
+Predictions before running. Keep the Sheet and existing clip [0.22, 0.38]. Try the slowest allowed wall, a half wall, a fast lane beside a slow region, and a fast ring with one strike in a rested sheet. Expect delays, curvature and no second ignition. Include a reset and q=0.46 as an explicitly unreachable comparison (a rested flame peaks near 0.426). Use four paired plane-front collisions with the existing slow rule to write a barrier, then read with one front. Try a point pair with the fast rule to look for refiring or a spiral. Watch to extinction or 22 s. Check a fresh seed and smaller step.
+
+The update has fixed sign. It cannot undo its own changes. Test whether a new experience can instead obscure the first memory's timing effect. Write a horizontal fast mark with a vertical point pair, then add a second pair at right angles and compare the orientation bias with repeating the first pair and a reset. For composition first try a painted horizontal lane on the left. Then train with a vertical pair on the left. Predict that a later pair of opposed horizontal inputs will meet further right and write a displaced mark, relative to reset. Track incremental writing away from the original lane. Use matched noise and keep the learning sign fixed. All regions and statistics are observer choices.
+
+One follow-up before stopping. The slowest allowed wall passed a rested front. Can earlier experience instead determine whether a second strike in recovering material becomes a wave at all? Strike the centre twice, 4.8, 5.6 or 7.5 s apart. Predict that a trained fast strip may pass a pulse earlier than a blank copy. Check matched input on both, no more training. Count remote cells previously ignited and firing again. Compare to a one-strike control. No search for a critical interval.
+
+The trained centre relayed the 5.6 s doublet while a reset centre failed in three trials. One check for the origin of this difference, with fresh seeds. Leave the same fast learning rule on during both test pulses. Compare paired training with reset, a trained copy with only the central cell reset and a reset copy retaining only that cell. If that cell alone emits but its neighbours are still refractory, initiation may require more than one modified cell. Also compare the same eight training strikes one by one with complete recovery to rule out simple exposure. Stop after this check.
+
+### A learned change in one cell can admit a second pulse
+
+![Central doublets in fresh and trained material](sheet/again.gif)
+
+After four simultaneous pairings at (40,18) and (40,62), let the entire 81 × 81 sheet recover. Freeze q and strike the centre twice. At 4.8 and 5.6 seconds the trained copy fired across the sheet again. On reset copies only the externally struck cell fired again. At 7.5 seconds both passed the second input. With only one strike neither repeated. All three seeds agreed. At 4.8 s some trained cells fired three times, an open question. The movies show flame. [Counts](sheet/again.csv) include imposed strikes, with remote defined as radius at least 15.
+
+![Learning enabled throughout, with exposure and centre-cell controls](sheet/live.gif)
+
+At 5.6 s with fresh seeds, leave learning on through both probes, using the same fixed-reference fast rule throughout. Compare four simultaneous pairs with the same eight stimuli alternating one at a time after complete recovery. Intervene on q before the first probe in two extra copies. The lower right repeats the paired reference.
+
+| Condition | Trials with second wave | Remote cells firing again in each trial |
+|---|---:|---:|
+| Paired | 3/3 | 5864 |
+| Separate | 0/3 | 0 |
+| No training | 0/3 | 0 |
+| Retain only centre q | 3/3 | 5864 |
+| Reset only centre q | 0/3 | 0 |
+
+[Fresh trials](sheet/play_check.csv). This is a local switch for a supplied doublet at a chosen location. The experimenter selected the intersection for the probes. The timing window and position tolerance are unknown. The paired centre had q=0.22, versus about 0.30 after separate inputs. In seed 101 the sampled central flame peaked near 0.283 on the second strike in both paired and reset copies. That lights up strongly with q=0.22 and only weakly with q=0.30. A neighbour then fires only in the former. The ordinary material dynamics amplify this difference. The rule and geometry were supplied. No second communication channel, trigger or different cell type was added.
+
+### One mark displaces the next
+
+![Earlier mark, later wave pair and new local writing](sheet/compose.gif)
+
+First paint a fast lane (q=0.22 for x ≤ 28 within two rows of y=40), or train with four simultaneous pairs at (18,18) and (18,62). Then strike (3,40) and (69,40) together once with learning active. The bottom row isolates the additional decrease in q (bright at 0.025). Top row is the old decrease (bright at 0.08). Measure the weighted mean column of new writing at x=26…46 and 5…18 rows off the original axis. [Means across seeds](sheet/compose.csv) were 35.97 for blank, 42.50 painted, 39.03 learned and 38.95 when the earlier learned changes beyond column 28 were reset. This last intervention limits the previous mark to the left. The later pair is externally supplied. The first experience biases where the next is stored. The usefulness of that shift for future behaviour is untested.
+
+### Masking without erasure
+
+![Four pairings followed by perpendicular or repeated training](sheet/overwrite.gif)
+
+The signed update only decreases q in the fast case. Four vertical pairings as above at x=40 gave a western probe a mean 384 ms advantage over a northern one at the central 3 × 3 patch. Four further pairings at (18,40) and (62,40) reduced it to 225 ms. Four repeats instead increased it to 707 ms. Reset gave −5 ms. The two independent probes launch from (18,40) and (40,18). The old mark persists in both treatments. [Timing data](sheet/overwrite.csv).
+
+### Painted and learned limits
+
+![One-strike tests of barriers, turns, lanes, rings and a learned strip](sheet/play_q.gif)
+
+The middle column of the top row is a nine-column band at the learned ceiling of 0.38. The learned barrier on the left came from four simultaneous opposing edge launches with the slow rule. Both delayed the wave and passed it. The half-wall in the second row is nine rows thick ending at x=55. At q=0.38 the front goes through. At 0.46 the front goes around and returns west. The right column of the top two rows uses an imposed value outside the learnable range, above peak flame plus the emission margin. No fuel was suppressed.
+
+The last row shows a fast lane and ring (q=0.22, background 0.38) and a learned horizontal strip. Each distorts propagation. All rested single-strike tests went quiet without repeat firing. No sustained spiral or independent secondary pulse appeared. Splitting around a ring alone did not produce circulation. These trials do not exclude other geometries. [Results](sheet/play_q.csv). First row launches on the left edge, second row and lane above the midpoint on that edge. Ring starts on its left rim, strip at the midpoint of the left edge.
+
+### Reproduce the sweep
+
+Run from sheet/ with requirements.txt installed. Commands write intermediate arrays in results/play_q/.
+
+```sh
+python3 play_q.py
+python3 play_memory.py
+python3 play_again.py
+python3 play_check.py
+python3 play_movie.py
+```
+
+All use the original Sheet at ±1% emitted noise and 80% update probability. Times in seconds, positions zero-based. Seeds 11 and 73 use 5 ms, 97 uses 2.5 ms. The learning-on check uses 101 and 137 at 5 ms and 179 at 2.5 ms. Training uses the stated seeds, fully recovering between episodes. Matched read seeds add 11000 for single strikes, 20000 for composition and additional training, 20100 for orientation probes and 30000 for doublets. Movies show the first seed in each group at 0.2 s intervals except composition (0.16 s) and masking (0.08 s). Quiet tails shown as blank. The learning rule adds sign × 0.01 × max(0, incoming − 4.5) on rising through 0.30 with clipping to [0.22,0.38]. All learning here uses negative sign except the slow barrier. The centre interventions change initial q only. Learning remains active for the fresh check.

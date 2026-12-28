@@ -78,6 +78,16 @@ A second strike in a recovering sheet can start a [free spiral](NOTEBOOK.md#a-fr
 
 ![Two spiral directions and a late strike](sheet/spiral.gif)
 
+## 9. Can experience decide whether a pulse travels?
+
+At a 5.6 s gap, the second pulse travelled across the trained sheet and died at the source in the reset sheet. [Keeping the learned change in one cell](NOTEBOOK.md#a-learned-change-in-one-cell-can-admit-a-second-pulse) was enough at the chosen launch point.
+
+![Paired, separate and centre-cell controls](sheet/live.gif)
+
+An earlier strip also [shifted where a later pair wrote its mark](NOTEBOOK.md#one-mark-displaces-the-next) by three cells. The sweep includes [masking](NOTEBOOK.md#masking-without-erasure) and [failed barriers and spirals](NOTEBOOK.md#painted-and-learned-limits).
+
+![One learned strip displaces another mark](sheet/compose.gif)
+
 ## Earlier work
 
 The [one-dimensional ring](ring/README.md) explored how two events leave a directional memory where fast and slow waves meet. Its original code, viewer, notebooks and plan are together under [ring/](ring/). Run its commands from that directory. The sheet builds on the [propagation study in neuron2025](https://github.com/pilgrimbeart/neuron2025/tree/cc562f141bf6406542f180f9b9ce621aad473a73/experiments/propagation).
