@@ -2,7 +2,7 @@
 
 **Can waves create structures which manipulate waves?**
 
-We want to know whether activity in a material can change how it responds next time. We start with a sheet of identical excitable cells. Each has fuel, a flame and a threshold q that sets how brightly the flame shines on its neighbours. For now we set q by hand. The sheet has yet to learn.
+We want to know whether activity in a material can change how it responds next time. We start with a sheet of identical excitable cells. Each has fuel, a flame and a threshold q that sets how brightly the flame shines on its neighbours. The first experiments set q by hand. Later ones let local illumination change it.
 
 [Play with the sheet](sheet/README.md) · [Research plan](PLAN.md) · [Lab notebook](NOTEBOOK.md) · [Lessons](LESSONS.md) · [Open questions](QUESTIONS.md)
 
@@ -30,7 +30,21 @@ Tripling the initial flame gave the wave about a quarter of a second’s head st
 
 ![Two launches in the same medium maintain a small separation](sheet/launch.gif)
 
-All four movies show seed 11 at a 5 ms numerical step. See [methods and reproduction](sheet/README.md) and [measurements across seeds](NOTEBOOK.md).
+The four movies above show seed 11 at a 5 ms numerical step. See [methods and reproduction](sheet/README.md) and [measurements across seeds](NOTEBOOK.md).
+
+## 4. Can a collision write a lens?
+
+[Pairing two points](NOTEBOOK.md#the-first-mark-and-the-first-probe) changes the speed of the next wave. The effect extends well beyond the point that helped create it.
+
+![Writing a slow or fast region with four pairs](sheet/write.gif)
+
+![An A-only pulse with and without the mark](sheet/read.gif)
+
+Four more waves from A alone strengthened the fast mark by 46% on average. A wave from an unfamiliar direction could also reinforce it. The last movie estimates the change with writing disabled.
+
+![Further writing by A alone](sheet/reinforce.gif)
+
+![Potential writing from three directions](sheet/directions.gif)
 
 ## Earlier work
 

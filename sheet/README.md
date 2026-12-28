@@ -28,3 +28,18 @@ python3 extra_movies.py
 ```
 
 Compare with [measurements.csv](measurements.csv) and [launch.csv](launch.csv). The renderers regenerate the four GIFs in the [project overview](../README.md) with seed 11, step 5 ms, one frame per 80 simulated ms and a pause at the end. Use the same seed to pair sites across conditions. Script parameters, predictions and interpretation are in the [notebook](../NOTEBOOK.md).
+
+## Writing and reading a possible lens
+
+From this directory run these commands in order. Intermediate arrays go into results/lens/. Allow roughly 250 MB and several minutes. Only the emission threshold stores a persistent change. The scripts use the unmodified Sheet and apply the local learning rule on each rising crossing of the fixed reference 0.30. The two directions of change are tested in separate sheets. Seed 11 supplies the animations at 5 ms, sampled every 80 ms, with faster playback for repeated strikes. The arrival map accumulates differences after both waves arrive. Light maps and histories are observer data.
+
+```sh
+python3 lens.py
+python3 lens_check.py
+python3 lens_movie.py
+python3 replay.py
+python3 direction.py
+python3 follow_movie.py
+```
+
+See the [predictions, matched controls and measurements](../NOTEBOOK.md). In lens.csv times are signed seconds relative to reset, light and peak are percentage changes, and xy entries name the centre of a 3 × 3 patch. Raw CSVs for replay and direction use changes in q units.

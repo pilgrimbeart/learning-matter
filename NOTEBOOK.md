@@ -39,3 +39,76 @@ Each ratio below is the median across 61 centre-line cells of the two-front sign
 For the last measurement, fresh seeds 101 and 137 gave 1.620–1.670. Within each trial the two-front fifth percentile exceeded the single-control 95th percentile, narrowly for seed 11. The two tails can overlap. Do not infer a general collision detector. q marks the midpoint of the emission ramp. The sample uses the incoming light **before** the update that carries flame through that midpoint. The display remembers the reading. The sheet does not.
 
 For launch strengths 0.12, 0.24 and 0.36, respectively, mean speeds over x = 44–68 were 12.312, 12.344 and 12.344 cells/s. Comparing the extremes, the mean lead was 0.245 s at x = 20 and 0.255 s at x = 68. The largest paired change in late speed was 0.77%. These means pool seven seed/step pairs. A difference in arrival time alone is insufficient evidence of a different mode of propagation.
+
+## 2026-12-28 · Oblique encounters, prediction and controls
+
+Measure the angle between the two directions of travel, so 180° is head-on. At t = 0 strike two straight lines at perpendicular distance 28 from the centre of an 81 × 81 sheet. Their inward normals are symmetric around the downward vertical. Each line launches in both directions. Compare simultaneous strikes with each alone under the same draws. Use unchanged uniform dynamics. Test 60°, 90°, 120° and 180°. Expect a moving intersection with speed approximately v/cos(angle/2) for the oblique cases, where v is the speed of either single front. Expect less contrast at shallow angles. Count repeat ignitions near the intersection. Sample the centre column over rows 25–55, use the median ratio of incoming light at q against the stronger matched single, and fit arrival time versus row. Estimate v using the projection of each single-front arrival gradient onto its normal in the central square. Use seed 11 at 5 ms, then independent seeds 23 at 5 ms and 47 at 2.5 ms. Run for 6 s.
+
+### Orientation control
+
+The 90° fronts travel on diagonals whereas 180° travels along the lattice axes. Repeat 90° with one horizontal line and one vertical line, both 28 cells from centre. Compare readings and speed along the diagonal bisector with the original 90° case. Use the same three seeds/steps. Expect a similar relative enhancement if it comes from meeting geometry.
+
+### Oblique results
+
+![Live flame and sampled incident light at 90 and 180 degrees](sheet/meeting.gif)
+
+The 90° meeting point swept down the sheet at 16.92 cells/s while each front advanced at 12.06 cells/s. The intersection of two straight fronts of speed v moves along the bisector at v/cos(θ/2). At 180° the ideal fronts meet along a line at once. All cells in the central square fired exactly once in all 12 paired trials. There was no second front through already fired cells within six seconds.
+
+![Progressively stronger line of sampled light as collision angle grows](sheet/angle-light.gif)
+
+| Angle | Mean single speed | Intersection speed | Mean of median light ratios |
+|---|---:|---:|---:|
+| 60° | 12.06 | 13.89 | 1.15 |
+| 90° | 12.06 | 16.92 | 1.30 |
+| 120° | 12.08 | 24.18 | 1.44 |
+| 180° | 12.31 | simultaneous in ideal geometry | 1.74 |
+
+The rotated 90° control gave 1.28–1.30. The dark lines are the imposed sources. Each one emits in both directions. The observer freezes local readings. These cells retain no mark. The monotone contrast is a population result for this geometry and does not establish that one cell can infer an angle from a single reading.
+
+From sheet/ run `python3 angles.py`, `python3 angle_movie.py` and `python3 rotate.py > rotated.txt`. The two films show seed 11, 5 ms updates sampled every 80 ms. See [measurements](sheet/angles.csv) and [rotated results](sheet/rotated.txt) (seed, step, single and sweep speeds, ratio and maximum ignition count).
+
+## 2026-12-28 · Can A and B make a lens? Predictions before running
+
+Use the unchanged 81 × 81 flame and fuel kernel. A=(18,40), B=(62,40) in (x,y). Strike both four times, allowing complete recovery between episodes. On each upward crossing of the **original** flame reference 0.30 add ±0.01 × max(0, incoming light − 4.5) to q, clipping to [0.22,0.38]. The reference is fixed so raising q cannot cause another crossing of a moving threshold. Light is sampled before the update and the changed q applies immediately afterwards. The 4.5 level is a hypothesis from the planar collision study. No cell knows the sites or test conditions. Plus should write a slow strip, minus a fast one.
+
+Predict a vertically elongated mark strongest near (40,40). A slow centre might bend a future front inward. Demand enhanced incident light near B compared with a reset copy, its surroundings and the rest of the sheet before calling it a selective focus. Probe A only after full fuel recovery with plasticity frozen. Compare matched noisy probes, using three-by-three spatial averages of first-ignition time and incoming light on rising through 0.30. Report B and its annulus (5–9 cells), and locate extrema five or more cells away from edges and A. Also score the absolute peak light. Keep full fields. Run seed 11 at 5 ms, then 23 at 5 ms and 47 at 2.5 ms. Test equal counts of A and B with timing dispersed across −1.2, +0.6, +1.2 and −0.6 s for a control. Inspect any surprising failure before changing physics.
+
+### Follow-up after inspecting seed 11, before testing replay
+
+The faster mark appears to increase the illumination at the original 0.30 crossing during the frozen A-only probe. That would tend to reinforce a fast mark. This observation could simply reflect sampling later relative to local emission. Measure drive max(incident − 4.5, 0) in the central five columns and rows 30…50 versus the same patch in the q-reset twin, with and without clipping by the remaining headroom. Compare with the response at B. This is potential writing on the first rising crossing in a frozen probe. A sustained memory requires a separate active test. For a causal check, reset only the central five columns of each synchronously trained sheet, then repeat the same A probe. Predict a smaller arrival shift at B if the central mark is responsible.
+
+### Active replay prediction
+
+From the stored synchronously trained q fields, give four more well-separated strikes at A alone with writing enabled. Compare with a blank twin with the same four inputs. Predict an increase in the fast mark around (40,40) and little growth of the slow mark. Measure mean absolute q change from 0.30 in the same 21 × 5 patch and the two neighbouring strips (x=28…32 and 48…52), so global drift does not count as a maintained local association. Use original three training seeds plus 20000 for replay. Test only these four extra episodes before drawing conclusions.
+
+### Specificity check
+
+If the change in feedback is tied to when cells emit, many sources may strengthen the mark. On fresh copies of the fast sheet compare one frozen strike from A with strikes from the north at (40,18) and the northwest at (24,24). No strikes at B. All are about 22 cells from the patch centre. Measure the potential q change at the same fixed reference in the central patch, allowing for clipping, and matched reset controls. Expect some reinforcement even from unfamiliar directions. Compare with replay before calling this associative recall.
+
+### The first mark and the first probe
+
+![Four pairings at A and B write a strip](sheet/write.gif)
+
+The two rules each wrote a narrow strip at the perpendicular bisector, wider or brighter near the middle. They also changed scattered cells elsewhere. In the five central columns the slow rule put 54–86% of its total absolute q change and the fast rule 75–94%. Both rules used a supplied threshold, sign, learning rate and bounds. Only the location of the mark emerged.
+
+![Travel of the first A-only strike and timing comparison](sheet/read.gif)
+
+Three matched A probes gave a mean delay of 27 ms with the slow mark or a 104 ms advance with the fast mark at B. Resetting q only in columns 38–42 left 5 ms delay or 3 ms advance. Dispersing training in time gave 43 ms delay or 67 ms advance. These are exploratory small samples. The annulus around B had shifts of 24 ms and 104 ms in the synchronous trials. Mean absolute peak-light changes at B were below 0.02% in each sign. Here peak is the maximum of incident light over time, separate from the sample on rising through 0.30. At that reference the slow B patch was 1.8% higher on average while the fast B patch was 0.4% lower. Across the interior the largest relative change was near the strip itself in all three fast trials (a 53% rise averaged over trial maxima). A 3 × 3 patch smooths all these spatial measurements. There is no convincing reconstruction of B.
+
+[Full results](sheet/lens.csv) and [central strip reset](sheet/lens_check.csv). Probe noise is shared across the reset and trained copies. Training starts with the same seed but episodes of different lengths consume different random draws. Equal counts with dispersed timing control for stimulation, not every aspect of exposure. Comparisons are against complete recovery with q retained, so they do not measure forgetting.
+
+### Additional A strikes with learning enabled
+
+![Four strikes at A, trained versus untrained](sheet/reinforce.gif)
+
+[Measurements](sheet/replay.csv). Four A-only waves increased the mean magnitude of the fast mark from 0.02969 to 0.04324 in the predefined middle patch. The three individual relative increases were 45.8%, 44.8% and 46.2%. In the initially blank twin four strikes at A produced only 0.00015 there. Trained flanks ended at 0.00047. The slow mark changed from 0.00907 to 0.00910. Replay resets the random generator at each launch to training seed + 20000 + 1000 × zero-based episode for both twins.
+
+The positive feedback has a plausible explanation. Once q falls, neighbours start emitting earlier, yet sampling still happens when the flame reaches 0.30. So at sampling time the region can look unusually bright even with only one incoming wave. The supplied rule can only grow or saturate its mark. This test measures additional writing, not protection against decay.
+
+### Does the mark recognise A?
+
+![Three single strikes on identical copies of the fast sheet](sheet/directions.gif)
+
+[Measurements](sheet/direction.csv). With writing frozen, the mean potential decrease in q in the central patch was 0.002936 from A, 0.002325 from the northwest and 0.000395 from the north. The latter two are 79% and 13% of A respectively. On reset sheets the corresponding values were 0.000024, 0.000050 and 0.000052. These are one-pass estimates. Changes within a pass could affect later cells if writing were enabled.
+
+The mark may favour waves that cross its length at a steep angle. To separate strip orientation from grid orientation, rotate the training pair around the centre and probe from a circle. Include B and unfamiliar points on the same axis at other distances.
