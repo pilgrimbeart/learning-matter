@@ -52,6 +52,16 @@ The [angular sweep](NOTEBOOK.md#the-axis-turns-with-the-training-pair) found 4.7
 
 ![Eight training axes with west probe and angular response](sheet/compass.gif)
 
+## 6. Can orientation change where two waves meet?
+
+A [local contact](NOTEBOOK.md#a-local-contact-launches-a-pulse) can launch a new wave in a resting sheet. Nine contacts fire for either orientation. Their timing differs.
+
+![One and nine contacts between source and receiver](sheet/relay.gif)
+
+Connect two differently trained sources to opposite ends of one receiver. The earlier wave travels further. The [meeting point](NOTEBOOK.md#two-patches-can-turn-orientation-into-a-collision-position) switches sides with the input axis in all 16 fresh probes. The bottom row duplicates the same source at both contacts.
+
+![Two sources and a duplicate control](sheet/race.gif)
+
 ## Earlier work
 
 The [one-dimensional ring](ring/README.md) explored how two events leave a directional memory where fast and slow waves meet. Its original code, viewer, notebooks and plan are together under [ring/](ring/). Run its commands from that directory. The sheet builds on the [propagation study in neuron2025](https://github.com/pilgrimbeart/neuron2025/tree/cc562f141bf6406542f180f9b9ce621aad473a73/experiments/propagation).

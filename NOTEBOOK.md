@@ -139,3 +139,52 @@ python3 compass_movie.py
 ```
 
 [Grid symmetry axes and resets](sheet/compass.csv) and [intermediate angles](sheet/intermediate.csv). Axis −1 means reset. Seeds 11 and 73 use 5 ms, 97 uses 2.5 ms. Probe seed is training seed + 30000 + zero-based angle index. Same sheet, noise and fixed 0.30 sampling reference as the lens study. The observer averages over 317 cells within radius 10, including unchanged cells. Rounding places sources at radii 21.54–22.63 cells. Angles increase clockwise from east. Probe copies start fully recovered. The movie samples every 0.2 s for 3 s. Measurements continue until every observer cell has crossed.
+
+## 2026-12-28 · Can a learned axis launch another wave?
+
+Prediction before running. On an uninterrupted recovered sheet, a single probe should burn through once with no second ignition. Check this directly. Then couple the centre to a fresh resting copy using the existing local event (incident light > 4.5 on rising through flame 0.30). For the first attempt let each such event strike the corresponding cell of the receiving sheet, one way, with the ordinary 0.12 ignition. Try one central contact and a 3 × 3 contact patch. Predict more outgoing waves along than across the trained axis. The larger contact could trigger too easily. Success means propagation to radius 15 in the receiver. The bridge and its location are supplied. No global decision or extra clock in either sheet.
+
+Train as in compass, four pairings per axis. Compare opposite ends and perpendicular probes with identical probes on reset copies. Use the same probe noise across training axes. Start with horizontal and vertical training, then check diagonals, fresh seeds and smaller dt. Report both failed and successful transfers.
+
+### Prediction after the relay trials
+
+With nine contacts every trained probe launched a wave, but perpendicular probes reached receiver radius 15 earlier than aligned probes in every trial. Test relative timing by feeding the recorded 3 × 3 contact events into opposite ends of one 61 × 61 resting sheet at (15,30) and (45,30). Use perpendicular training axes in the two sources and the same input angle. Predict that the meeting point moves towards the aligned side. Estimate its position by the last first-ignition time along the centre line between contacts. This is observer data only. Swap the feeds and duplicate the same feed to both ends as controls. Check a stricter local readout by recording which immediate neighbour of the centre fires first. Test fresh independent noise in the two sources after the matched trials. No feedback from the receiver so replaying contact events at original times is equivalent to live coupling.
+
+### A local contact launches a pulse
+
+![West probe and receiver flame for one and nine contacts](sheet/relay.gif)
+
+The original sheet burned once. No cell reignited in the observation windows. For the three west probes shown (seed 11, first four seconds), we checked to extinction at 7.45–7.62 s. Other probes ran for four seconds. The bottom row is an added resting 41 × 41 sheet, with its own local dynamics. White boxes mark the supplied contact on each 81 × 81 source. At each rising crossing of 0.30 with incoming light above 4.5, the corresponding receiving cell gets a normal strike. The source q field stays frozen. This reuses the local condition for writing, before any clipping of q.
+
+| Contact | Along training axis | Perpendicular | Reset |
+|---|---:|---:|---:|
+| Centre only | 22/24 | 12/24 | 0/24 |
+| Central 3 × 3 | 24/24 | 24/24 | 2/24 |
+
+[Relay trials](sheet/relay.csv). A hit requires propagation to radius 15 by four seconds. The larger bridge lost binary selectivity. But the first qualifying contact averaged 1.865 s for perpendicular inputs and 2.247 s for aligned inputs. The wave can run along the fast strip when the input is perpendicular to the training axis. That geometry plausibly explains why the weaker reinforcement arrives first. Mean arrival at receiver radius 15 was 3.182 vs 3.539 s.
+
+### Two patches can turn orientation into a collision position
+
+![Opposite contacts feed a common receiver, with duplicate inputs below](sheet/race.gif)
+
+Top row, seed 11. Two differently trained sheets receive the same probe. Their central 3 × 3 patches drive the boxed sites in the receiver. The left input was trained east–west and the right north–south. In the lower control both contacts receive identical east–west sheet events. The white triangle estimates the final centre-line arrival between contacts from 80 ms frames. Numerical measurements use every simulation step. The dashed line marks the midpoint. The display is cropped vertically.
+
+Across [24 matched probes](sheet/race.csv), the last point to ignite between the contacts lay towards the aligned side 24 times, on average 2.27 cells off centre. Swapping contacts reversed the result in 24/24. With duplicated events, 14/24 landed exactly at the centre. The two cells either side of centre fired in the predicted order 24/24 times with distinct training and 12/24 with duplicate input. Their mean lead was 190 ms with distinct training.
+
+[Fresh trials](sheet/race_fresh.csv) used independently trained sources with independent noise. Both contacts launched on every trial. Both the collision side and immediate neighbour order agreed with the prediction on 16/16 probes, with mean displacement 2.19 cells and mean lead 181 ms. These are four new pairs of trained sheets with four probes per pair. Only the two trained axes and their opposites were tested. The observations share training histories.
+
+The three sheets, simultaneous copies of the input, contact positions and local transfer rule were supplied. No cell compares distant times or receives a direction label. The observer determines the collision position and the order of the two neighbours. No device inside the sheet yet converts that order into a decision. A differential delay in delivering the same probe to the two sources could bias or overturn the result.
+
+### Reproduction
+
+Run in sheet/ with requirements.txt installed. The replay uses recorded local contact times because the connections are one way. A contact is applied at the start of the corresponding receiver step. All times are simulated seconds. The receiver starts fully recovered. The opposing contacts are 30 cells apart. The measured shift is the mean x offset of tied latest first ignitions along the line between their centres. Positive lead means the left neighbour fired first. In the swap control left_axis records the original assignment before swapping.
+
+```sh
+python3 relay.py
+python3 race.py
+python3 race_fresh.py
+python3 race_stats.py
+python3 relay_movie.py
+```
+
+Matched training seeds 11, 73, 97 use axes 0° and 90°. Seeds 131, 157, 199 use 45° and 135°. Train with four paired strikes at radius 22 as in compass. Probe seed equals training seed + 40000 + angle in degrees clockwise from east. Receiver adds 50000 to probe seed for the single relay, or uses training seed + 60000 + angle for the race. Fresh pairs use left seeds 211, 223, 241, 257 respectively with axes 0°, 45°, 0°, 45°. Right seed is left + 1 and right axis is left + 90°. Add 70000 + angle to each training seed for fresh probes and 80000 + angle to left seed for the receiver. Use 5 ms steps except for 97, 199 and the last two fresh pairs at 2.5 ms. Emission noise is ±1% and each cell updates with probability 0.8 per step. Receiver races run for 4.8 s. The scripts use one pool of five workers per simulation command.
