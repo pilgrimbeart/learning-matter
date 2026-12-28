@@ -1,10 +1,9 @@
 # Open questions
 
-1. Can a local estimate of typical variation learn a useful window width despite occasional large arrivals? Compare against the learned centre with fixed ±12% tolerance. Can the neighbouring patch be protected on either side of the source?
-2. Can the location of a learned patch determine when a response arrives, without supplying a delay at the contacts?
-3. How many independently reversible associations fit when routes overlap? Require a separate unpairing control for each route.
-4. Why does equal-speed training give a small reverse bias in the full schedules but none with isolated repeated pairs?
-5. Can a unit probe reach a distant destination without prolonged circulation or strengthening a nearer contact on the same path?
-6. Can diffusion suppress the outward bias from isolated pulses using only local information?
-7. During one lifetime, does a changing delay move, broaden or duplicate the original memory? When a relationship returns, can we distinguish faster reacquisition from residual memory?
-8. Can a smooth interaction replace the hard amplitude window while preserving an independently trained neighbour on either side?
+1. Does the light measured when flame reaches q distinguish a collision from a single curved front? Shift the meeting point with a delayed strike and compare against a single front through the slow disc.
+2. Can the same event alter q locally so a later wave reads a persistent mark? Compare a q reset with matched elapsed time and fuel.
+3. Can gradients focus excitation strongly enough to start an independent pulse?
+4. Is there a second stable wave speed at fixed parameters, selectable by pulse spacing, front shape or the recovery state?
+5. Can two distinct polarities survive repeated regeneration without supplying another channel? A negative fluctuation around a resting level and a signed signal are separate hypotheses.
+
+[Earlier ring questions](ring/QUESTIONS.md)

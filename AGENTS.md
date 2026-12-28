@@ -8,3 +8,10 @@ Read [the brief](README.md), then [the current state](NOTEBOOK.md) and [open que
 - Before a run, write down the prediction and controls. Record how to reproduce it, including units, parameters and seeds. Compare on matched trials, then check fresh seeds, noise and sensitivity to timing. Investigate unexpected behaviour before changing the rule.
 - Make visualisations readable without colour. Pair colour with labels, shapes or line styles and use a colour-blind-friendly palette.
 - Run one long job at a time on the shared laptop. Stop processes only by explicit PID.
+
+## Documenting dynamics
+
+- Every new experiment on dynamics includes a short looping animated GIF made from simulation frames, linked inline beside the result. Label the quantity, time, conditions and any imposed geometry. Pair the control and treatment at the same time and scale when comparing them.
+- Give the reproduction command, seed and quantitative result alongside the GIF. Show failures when informative. Keep GIFs compact and review representative frames. Separate imposed features from emergent ones.
+- Keep the original one-dimensional work under ring/. The active two-dimensional study is in sheet/. Read PLAN.md before extending it.
+- Whenever presenting experimental results to Pilgrim, show the animated GIFs inline in the response as well as in the repository. A link alone is insufficient.
