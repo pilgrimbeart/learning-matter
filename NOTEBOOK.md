@@ -112,3 +112,30 @@ The positive feedback has a plausible explanation. Once q falls, neighbours star
 [Measurements](sheet/direction.csv). With writing frozen, the mean potential decrease in q in the central patch was 0.002936 from A, 0.002325 from the northwest and 0.000395 from the north. The latter two are 79% and 13% of A respectively. On reset sheets the corresponding values were 0.000024, 0.000050 and 0.000052. These are one-pass estimates. Changes within a pass could affect later cells if writing were enabled.
 
 The mark may favour waves that cross its length at a steep angle. To separate strip orientation from grid orientation, rotate the training pair around the centre and probe from a circle. Include B and unfamiliar points on the same axis at other distances.
+
+## 2026-12-28 · Does the preference turn with the pair?
+
+Prediction before running. After four synchronous fast-rule pairings at radius 22, potential reinforcement should be larger along the pair axis than at right angles. Train at 0, 45, 90 and 135 degrees clockwise from east. Probe 16 equally spaced nominal angles, rounding source offsets to whole cells. Use a fixed circular observer of radius 10 at the centre to avoid rotating the measurement window. Compare each frozen field with a fully reset sheet under identical probe noise. Report the axis of the second angular harmonic of the trained minus reset response and check opposite directions separately. Repeat with independent noise and a smaller time step. No change to the cells.
+
+After the first seed, all four axes showed larger responses along than across. All four are grid symmetry axes. Before examining intermediate orientations, predict the same tracking for 22.5, 67.5, 112.5 and 157.5 degrees. Keep the same probes, noise and reset baselines.
+
+### The axis turns with the training pair
+
+![Eight separately trained sheets, reset and trained west probes and full angular responses](sheet/compass.gif)
+
+Each scene shows the same west probe on reset and trained copies (seed 11, seconds since launch). The lower left shows the frozen decrease in q, brighter up to 0.08. White circles mark supplied training sites. The lower right shows mean potential decrease per cell for each of 16 probe directions over three trials. The small central trace is the reset control. The dashed line joins the two training directions. Each change of orientation starts a separately trained sheet.
+
+The trained response along the pair axis averaged 0.001031 versus 0.000219 perpendicular, a pooled ratio of 4.72. Opposite ends averaged 0.001038 and 0.001025. Reset probes averaged 0.000045. All 24 trained sheets favoured the pair axis, with individual ratios 3.00–12.95. Relative to the nominal axes 0, 22.5, 45, 67.5, 90, 112.5, 135 and 157.5 degrees, the corresponding fitted axes from mean curves were 1.0, 22.9, 45.1, 65.2, 90.9, 111.9, 134.6 and 156.8 degrees. Maximum individual fit error was 3.8 degrees. The fit is half the angle of the sum of reset-subtracted responses weighted by exp(2iθ). It estimates the symmetry axis of a broad response, not angular resolution. Offsets of 22.5 degrees retained about 99% of the aligned response.
+
+A fixed grid preference cannot explain the rotation alone. The result is consistent with the strip's geometry favouring waves crossing it. The observer estimates how much would be written at first crossing with q frozen, including clipping. This is neither a local output signal nor evidence of selective recall. Noise and step size change together in the third trial, so magnitude sensitivity needs a separate check.
+
+Run from sheet/ with Python 3 and requirements.txt installed.
+
+```sh
+python3 compass.py
+python3 compass.py --intermediate
+python3 compass_stats.py
+python3 compass_movie.py
+```
+
+[Grid symmetry axes and resets](sheet/compass.csv) and [intermediate angles](sheet/intermediate.csv). Axis −1 means reset. Seeds 11 and 73 use 5 ms, 97 uses 2.5 ms. Probe seed is training seed + 30000 + zero-based angle index. Same sheet, noise and fixed 0.30 sampling reference as the lens study. The observer averages over 317 cells within radius 10, including unchanged cells. Rounding places sources at radii 21.54–22.63 cells. Angles increase clockwise from east. Probe copies start fully recovered. The movie samples every 0.2 s for 3 s. Measurements continue until every observer cell has crossed.

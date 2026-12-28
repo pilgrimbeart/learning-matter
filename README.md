@@ -46,6 +46,12 @@ Four more waves from A alone strengthened the fast mark by 46% on average. A wav
 
 ![Potential writing from three directions](sheet/directions.gif)
 
+## 5. Does the preference turn with the pair?
+
+The [angular sweep](NOTEBOOK.md#the-axis-turns-with-the-training-pair) found 4.7 times as much potential reinforcement along the training axis as across it. Each scene shows a separately trained sheet. The dashed line shows the imposed training axis. The lobes show the response to 16 independent probes.
+
+![Eight training axes with west probe and angular response](sheet/compass.gif)
+
 ## Earlier work
 
 The [one-dimensional ring](ring/README.md) explored how two events leave a directional memory where fast and slow waves meet. Its original code, viewer, notebooks and plan are together under [ring/](ring/). Run its commands from that directory. The sheet builds on the [propagation study in neuron2025](https://github.com/pilgrimbeart/neuron2025/tree/cc562f141bf6406542f180f9b9ce621aad473a73/experiments/propagation).
