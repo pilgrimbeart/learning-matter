@@ -2,6 +2,7 @@
 
 ## Sheet
 
+- **Different directions can carry different rhythms.** In [thirty taps](sheet/RHYTHM.md), rotating the earlier training sites exchanged which detector followed almost every beat and which often skipped alternate beats.
 - **Light can cause a silent burn.** After [three point taps](sheet/SHADOW.md), the third wave runs between strips depleted by the second. Restoring fuel there can even prevent a distant arrival.
 - **A tap can be silent and still matter.** On the [intact sheet](sheet/QUIET.md), missing one fuel-consuming tap let one cell relay a whole wave.
 - **Timing can become transmission.** In [a recovering band](sheet/PASS.md), previous traffic changed which waves passed after identical launches. Isolating the band required restoring the exterior.

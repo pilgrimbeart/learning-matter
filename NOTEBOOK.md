@@ -454,3 +454,7 @@ Follow-up on a copy after 180 s. Forty separate central waves with fuel restored
 ## 2026-12-29 · Silent strips from a travelling wave
 
 [Study 15](sheet/SHADOW.md). Ten opposed pairs followed by three identical central taps spaced 4.8 s apart. The middle wave ignites two strips without emission. Across seven runs, 20 of 321 silent cell observations emit after tap three, rising to 321 on diagnostic copies with fuel restored only there. Prior training rotates the third front. Refuelling sometimes prevents remote arrivals. A 4.5 s gap gave ambiguous launches and overlap.
+
+## 2026-12-29 · Thirty taps
+
+[Study 16](sheet/RHYTHM.md). With 3.2 s inputs an omission permits the next wave. At 4.5 s two equidistant sites show different rates that swap with the orientation of earlier training, including with ±100 ms jitter and the finer step. Seed 2203 at 10 ms, 5.6 s intervals, gave 52 centre returns after the final window and went dark 311.09 s after the last tap. Omit tap 15 and it went dark after 23.42 s. No long response in that seed at 5 ms. The continuing rhythm was slower than the input.
