@@ -420,3 +420,7 @@ The four patterns survived jitter in the 81-square setup. Test 61 and 101 withou
 ## 2026-12-29 · Challenge the sequence interpretation
 
 [Counterexamples and matched tests](sheet/COUNTERS.md). At 5 ms resolution, three separate pair measurements per order reproduced all 72 contact times from the original jittered study and all 54 from a fresh fixed-tempo study, including ordering failures. The same noise streams are essential to this exact comparison. Consistency by itself did not give a beat priority. Holding the last beat fixed left it last in 18/18 matched reads. The earlier order and timing records stand. The interpretation is narrower.
+
+## 2026-12-29 · Balanced histories
+
+[Matched schedules, films and controls](sheet/BALANCE.md). The common central tap masked much of the difference between lessons with identical per-site delay distributions. The second tap changed 0/48 remaining contact times. Omitting A during training allowed collisions between the outer waves. On all six fresh jittered sheets, a later A probe revealed the distinction at two chosen pairs of passive points. No sequence completion or autonomous use demonstrated.

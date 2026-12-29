@@ -2,6 +2,7 @@
 
 ## Sheet
 
+- **A common starting wave can mask other relationships.** Without that wave during training, balanced outer histories left different arrival orders between the contacts. Giving a partial cue still failed to select the ending. [Balanced lessons](sheet/BALANCE.md)
 - **Test an independent explanation for each output.** Nine pair-only fields predicted every contact time from six full lessons under matched noise. Arrival order alone cannot distinguish delay memory from a chain. A fixed late beat came last in all matched reads. [Counterexamples](sheet/COUNTERS.md)
 - **Order and rhythm can come apart.** A passing wave can recover a learned order with compressed timing. A rotating front can continue after release even with q fixed. [Sequence experiments](sheet/REPLAY.md)
 - **Distinguish ignition from emission.** A recovering cell can ignite without producing light. All 200 apparent third ignitions in the doublet test were dark.

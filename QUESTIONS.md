@@ -14,6 +14,6 @@
 
 11. Where does a collision leave its strongest timing effect when the four inputs form an irregular shape?
 
-12. Can the sheet distinguish two histories with identical A-to-point delay distributions but different pairings among B, C and D? Can any single cue restart a learned sequence of distinct waves with their original spacing?
+12. Can the arrival differences between the trained points influence a later wave without externally comparing times? Can any single cue restart a learned sequence of distinct waves with their original spacing?
 
 [Earlier ring questions](ring/QUESTIONS.md)
