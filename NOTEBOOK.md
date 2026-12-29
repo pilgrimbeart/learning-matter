@@ -446,3 +446,7 @@ Follow-up on a copy after 180 s. Forty separate central waves with fuel restored
 ## 2026-12-29 · Downstream transmission
 
 [Study 13](sheet/PASS.md). A rested threshold band changed arrival time without switching. Hold recovering fuel fixed and change only learned q in rows 15–25. Of 99 matched comparisons across delays, 31 passed only with training and none only without. Experiencing the histories sequentially on new seeds gave 7/12 versus 0/12 at 4.2 s. The exterior was restored. Intact controls failed before entry. No extra cell mechanism.
+
+## 2026-12-29 · A one-cell relay
+
+[Study 14](sheet/QUIET.md). A wave prepares cells to accept taps without emitting light. Tap three rows in its wake and a second wave stops. Spare one cell and the wave reappears downstream in all eight checks. Identical entry, no resets, no q difference at launch. Recovery removes the obstacle. Previous traffic advanced passage in the 10 ms tests but that shift did not survive the 5 ms check at the sampled intervals.
