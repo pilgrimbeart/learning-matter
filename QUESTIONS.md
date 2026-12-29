@@ -14,4 +14,6 @@
 
 11. Where does a collision leave its strongest timing effect when the four inputs form an irregular shape?
 
+12. Does a consistently timed beat gain priority even when the other beats move around it? Can any single cue restart a learned sequence of distinct waves with their original spacing?
+
 [Earlier ring questions](ring/QUESTIONS.md)

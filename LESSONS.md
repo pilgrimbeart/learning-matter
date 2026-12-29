@@ -2,6 +2,7 @@
 
 ## Sheet
 
+- **Order and rhythm can come apart.** A passing wave can recover a learned order with compressed timing. A rotating front can continue after release even with q fixed. [Sequence experiments](sheet/REPLAY.md)
 - **Distinguish ignition from emission.** A recovering cell can ignite without producing light. All 200 apparent third ignitions in the doublet test were dark.
 - **A wave can read memory remotely.** A learned speed change alters arrival time, which determines local fuel recovery. At an unchanged far site this can decide whether a later strike launches another wave.
 - **A driven state can remember timing.** Under periodic stimulation, one delayed event can reverse the direction of later waves even with q fixed. Interrupted drive can erase that distinction.

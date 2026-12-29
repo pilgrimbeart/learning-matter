@@ -412,3 +412,7 @@ The four patterns survived jitter in the 81-square setup. Test 61 and 101 withou
 ## 2026-12-29 · Four fingers and eight listening points
 
 [Pairings, controls, films and data](sheet/PAIRS.md). Equal exposure in different pairs rotated the direction of earliest response to a central tap. A joint event at B and C accelerated a later wave between A and D, even when neither received an external training tap. The code used the existing rule throughout.
+
+## 2026-12-29 · A missing sequence
+
+[Films, predictions, checks and failures](sheet/REPLAY.md). A single central cue retrieved the order of three equally distant contacts after nine rested lessons on 10/12 independently trained sheets. Timing collapsed into a fraction of a second. Teaching the reverse often promoted the shared middle beat. Separately, broad rotating stimuli left a moving pattern for several circuits, even on a fixed sheet. Keeping just q could not restart this motion.
