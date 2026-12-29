@@ -18,6 +18,6 @@
 
 13. Does a third wave prevent an otherwise strong pair collision in the parity test? Would any local event reliably reveal the stored distinction?
 
-14. How little prior experience can change the effect of a later wave? Try one collision, then single waves from a different direction. Does the mark spread, sharpen or disappear into the background?
+14. Does the [amplification after one collision](sheet/SEED.md) follow the mark when the collision moves off-centre or the crossing waves come from the other side?
 
 [Earlier ring questions](ring/QUESTIONS.md)
