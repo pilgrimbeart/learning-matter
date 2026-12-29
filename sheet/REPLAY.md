@@ -1,5 +1,7 @@
 # What happens when we stop playing?
 
+> Follow-up correction — [separate pairs predicted all 72 recorded contact times](COUNTERS.md). The measured order is real, but these tests do not require a learned chain of events. A fixed late beat consistently came last.
+
 **A single wave can read a learned order. A rotating front can keep a sequence going. We have yet to see a rested sheet start a train of correctly timed waves from one cue.**
 
 [Jump to the films](#a-single-tap-reads-six-different-orders)

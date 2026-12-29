@@ -416,3 +416,7 @@ The four patterns survived jitter in the 81-square setup. Test 61 and 101 withou
 ## 2026-12-29 · A missing sequence
 
 [Films, predictions, checks and failures](sheet/REPLAY.md). A single central cue retrieved the order of three equally distant contacts after nine rested lessons on 10/12 independently trained sheets. Timing collapsed into a fraction of a second. Teaching the reverse often promoted the shared middle beat. Separately, broad rotating stimuli left a moving pattern for several circuits, even on a fixed sheet. Keeping just q could not restart this motion.
+
+## 2026-12-29 · Challenge the sequence interpretation
+
+[Counterexamples and matched tests](sheet/COUNTERS.md). At 5 ms resolution, three separate pair measurements per order reproduced all 72 contact times from the original jittered study and all 54 from a fresh fixed-tempo study, including ordering failures. The same noise streams are essential to this exact comparison. Consistency by itself did not give a beat priority. Holding the last beat fixed left it last in 18/18 matched reads. The earlier order and timing records stand. The interpretation is narrower.
