@@ -12,4 +12,6 @@
 
 10. When a moving source doubles back, what becomes visible at the places it missed? Can a naturally passing front reveal such a gap?
 
+11. Where does a collision leave its strongest timing effect when the four inputs form an irregular shape?
+
 [Earlier ring questions](ring/QUESTIONS.md)

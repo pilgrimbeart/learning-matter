@@ -408,3 +408,7 @@ The four patterns survived jitter in the 81-square setup. Test 61 and 101 withou
 ## 2026-12-29 · A moving fingertip
 
 [Films, observations, predictions, controls and reproduction](sheet/PROD.md). Tracing a circle happened to leave a quiet necklace of depleted cells. Going back to the logs suggested skipping one tap. The next lap then launched a wave, even with writing disabled. The original silence was fragile to noise and imprecise motion. We left the material alone.
+
+## 2026-12-29 · Four fingers and eight listening points
+
+[Pairings, controls, films and data](sheet/PAIRS.md). Equal exposure in different pairs rotated the direction of earliest response to a central tap. A joint event at B and C accelerated a later wave between A and D, even when neither received an external training tap. The code used the existing rule throughout.
