@@ -18,6 +18,6 @@
 
 13. Does a third wave prevent an otherwise strong pair collision in the parity test? Would any local event reliably reveal the stored distinction?
 
-14. Does the [amplification after one collision](sheet/SEED.md) follow the mark when the collision moves off-centre or the crossing waves come from the other side?
+14. Can prior traffic control transmission of an already travelling pulse when its launch site is held fixed? Test for a downstream gate rather than a change in launch.
 
 [Earlier ring questions](ring/QUESTIONS.md)

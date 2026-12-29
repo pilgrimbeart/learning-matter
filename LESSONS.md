@@ -2,6 +2,7 @@
 
 ## Sheet
 
+- **A local flash need not launch a wave.** In [the curved trace experiment](sheet/CURVE.md), exchanging one cell’s threshold transferred the second pulse’s success or failure between sheets.
 - **Crossing a trace can strengthen it.** After [one collision](sheet/SEED.md), waves crossing the mark increased the timing advantage of later waves travelling along it more than repeated trips along the mark did.
 - **Reading can rewrite the sheet.** [Forty isolated waves](sheet/WEATHER.md#can-a-single-wave-write) changed an experienced sheet much more than a fresh one. Shuffling the field preserved that effect while narrowing the first wave’s spread in corner arrival times.
 - **A wave can pass without leaving a trace.** In [a lifetime of taps](sheet/WEATHER.md), much of the rim still carried waves after the interior had mostly run out of room to change. Missing neighbours at the edge limit the light available for writing.

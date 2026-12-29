@@ -438,3 +438,7 @@ Follow-up on a copy after 180 s. Forty separate central waves with fuel restored
 ## 2026-12-29 · One collision
 
 [Study 11 and three films](sheet/SEED.md). Two simultaneous taps versus separate taps and fresh controls. The original prediction failed. After 32 isolated waves the extra change in q at the meeting line was greater for crossing or diagonal waves than for waves along it. Little change in the difference six to twelve cells away. A later wave down the line gained 81–183 ms on average after crossing versus 41–71 ms after travelling along it. Two seeds at 10 ms and one repeated at 5 ms, eight diagnostic reads per map. Open question about off-centre collisions and direction reversal.
+
+## 2026-12-29 · Curved traces and pulse pairs
+
+[Study 12](sheet/CURVE.md). A 1.1 s delay bent the mark. Crossings from either side strengthened the curved strip relative to separate taps. A flat probe showed no clear focus. A second tap after 5.6 s always produced local light but sometimes failed remotely. In all 47 of 72 matched comparisons with different remote outcomes, swapping only the initial q of the launch site exchanged both outcomes. The favourable history reversed between seeds. Two seeds and one finer rerun, with eight reads per field.
