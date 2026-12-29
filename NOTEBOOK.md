@@ -404,3 +404,7 @@ The four patterns survived jitter in the 81-square setup. Test 61 and 101 withou
 ## 2026-12-29 · Size result
 
 [Fixed versus scaled timing](sheet/OVERNIGHT.md#changing-the-size). The smaller sheet always responded at both sites and the larger at neither with the original delay. The preselected travel adjustment recovered the four outcomes in 24/24 histories. The reference interval is still external.
+
+## 2026-12-29 · A moving fingertip
+
+[Films, observations, predictions, controls and reproduction](sheet/PROD.md). Tracing a circle happened to leave a quiet necklace of depleted cells. Going back to the logs suggested skipping one tap. The next lap then launched a wave, even with writing disabled. The original silence was fragile to noise and imprecise motion. We left the material alone.

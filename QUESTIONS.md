@@ -10,4 +10,6 @@
 8. Can one learned response write a lasting distinction in another part of an uninterrupted sheet without a specially positioned read stimulus?
 9. Can repeated reading change the remembered order? Which changes in q help, and which destroy the timing window?
 
+10. When a moving source doubles back, what becomes visible at the places it missed? Can a naturally passing front reveal such a gap?
+
 [Earlier ring questions](ring/QUESTIONS.md)

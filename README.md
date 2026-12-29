@@ -5,6 +5,8 @@
 We want to know whether activity in a material can change how it responds next time. We start with a sheet of identical excitable cells. Each has fuel, a flame and a threshold q that sets how brightly the flame shines on its neighbours. The first experiments set q by hand. Later ones let local illumination change it.
 
 [Play with the sheet](sheet/README.md) · [Research plan](PLAN.md) · [Lab notebook](NOTEBOOK.md) · [Lessons](LESSONS.md) · [Open questions](QUESTIONS.md)
+[Field notes · What happens when a moving finger misses one tap?](sheet/PROD.md)
+
 
 ## New study · Can a wave read a memory from a distance?
 
