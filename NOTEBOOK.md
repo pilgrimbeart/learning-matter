@@ -428,3 +428,9 @@ The four patterns survived jitter in the 81-square setup. Test 61 and 101 withou
 ## 2026-12-29 · Every pair balanced
 
 [Study 9, four films and controls](sheet/PARITY.md). The two parity classes leave different changes in q even when every pair occupies every pair of slots once. On fresh sheets a reference-map comparison distinguished 16/16 stored fields and 14/16 first-light maps. Comparing average arrival times on the diagonals gave 6/16. The sum of separate virgin-sheet changes differed across classes under matched noise. No autonomous use shown.
+
+## 2026-12-29 · A lifetime of taps
+
+[Study 10, three films and data](sheet/WEATHER.md). Twelve sites, 2,400 attempted taps per sheet over 1,200 s, four loosely timed pairs versus cyclic shifts of the partners. No new dynamics. Across three matched pairs the biggest difference in the stored fields at minute intervals came at minute four. By minute twenty at least 98.9% of cells three or more cells from the boundary had reached minimum q in every sheet. The rim still carried waves. Boundary loss explains why most rim cells never wrote. All six went quiet within 0.39 s of cut-off.
+
+Follow-up on a copy after 180 s. Forty separate central waves with fuel restored between trials reduced mean q 4.4 to 13 times as much as on fresh sheets. Rearranging q within square rings preserved strong writing but reduced first-wave corner timing spread in all three trials. No second stimulus needed for writing. The dependence on simulation step deserves a matched-seed check.

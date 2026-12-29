@@ -2,6 +2,9 @@
 
 ## Sheet
 
+- **Reading can rewrite the sheet.** [Forty isolated waves](sheet/WEATHER.md#can-a-single-wave-write) changed an experienced sheet much more than a fresh one. Shuffling the field preserved that effect while narrowing the first wave’s spread in corner arrival times.
+- **A wave can pass without leaving a trace.** In [a lifetime of taps](sheet/WEATHER.md), much of the rim still carried waves after the interior had mostly run out of room to change. Missing neighbours at the edge limit the light available for writing.
+
 - **A difference can survive balancing every pair.** In [the parity test](sheet/PARITY.md), isolated changes did not add up to the same map. The trace in q was easier to distinguish than the order of wave arrivals.
 - **A common starting wave can mask other relationships.** Without that wave during training, balanced outer histories left different arrival orders between the contacts. Giving a partial cue still failed to select the ending. [Balanced lessons](sheet/BALANCE.md)
 - **Test an independent explanation for each output.** Nine pair-only fields predicted every contact time from six full lessons under matched noise. Arrival order alone cannot distinguish delay memory from a chain. A fixed late beat came last in all matched reads. [Counterexamples](sheet/COUNTERS.md)
