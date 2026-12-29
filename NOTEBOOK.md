@@ -424,3 +424,7 @@ The four patterns survived jitter in the 81-square setup. Test 61 and 101 withou
 ## 2026-12-29 · Balanced histories
 
 [Matched schedules, films and controls](sheet/BALANCE.md). The common central tap masked much of the difference between lessons with identical per-site delay distributions. The second tap changed 0/48 remaining contact times. Omitting A during training allowed collisions between the outer waves. On all six fresh jittered sheets, a later A probe revealed the distinction at two chosen pairs of passive points. No sequence completion or autonomous use demonstrated.
+
+## 2026-12-29 · Every pair balanced
+
+[Study 9, four films and controls](sheet/PARITY.md). The two parity classes leave different changes in q even when every pair occupies every pair of slots once. On fresh sheets a reference-map comparison distinguished 16/16 stored fields and 14/16 first-light maps. Comparing average arrival times on the diagonals gave 6/16. The sum of separate virgin-sheet changes differed across classes under matched noise. No autonomous use shown.

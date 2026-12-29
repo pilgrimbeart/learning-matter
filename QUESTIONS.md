@@ -16,4 +16,6 @@
 
 12. Can the arrival differences between the trained points influence a later wave without externally comparing times? Can any single cue restart a learned sequence of distinct waves with their original spacing?
 
+13. Does a third wave prevent an otherwise strong pair collision in the parity test? Would any local event reliably reveal the stored distinction?
+
 [Earlier ring questions](ring/QUESTIONS.md)
