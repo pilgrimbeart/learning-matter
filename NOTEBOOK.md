@@ -450,3 +450,7 @@ Follow-up on a copy after 180 s. Forty separate central waves with fuel restored
 ## 2026-12-29 · A one-cell relay
 
 [Study 14](sheet/QUIET.md). A wave prepares cells to accept taps without emitting light. Tap three rows in its wake and a second wave stops. Spare one cell and the wave reappears downstream in all eight checks. Identical entry, no resets, no q difference at launch. Recovery removes the obstacle. Previous traffic advanced passage in the 10 ms tests but that shift did not survive the 5 ms check at the sampled intervals.
+
+## 2026-12-29 · Silent strips from a travelling wave
+
+[Study 15](sheet/SHADOW.md). Ten opposed pairs followed by three identical central taps spaced 4.8 s apart. The middle wave ignites two strips without emission. Across seven runs, 20 of 321 silent cell observations emit after tap three, rising to 321 on diagnostic copies with fuel restored only there. Prior training rotates the third front. Refuelling sometimes prevents remote arrivals. A 4.5 s gap gave ambiguous launches and overlap.

@@ -18,6 +18,6 @@
 
 13. Does a third wave prevent an otherwise strong pair collision in the parity test? Would any local event reliably reveal the stored distinction?
 
-14. Can naturally arriving light create the [silent obstacle](sheet/QUIET.md) or spare a relay cell without the experimenter specifying the three rows?
+14. Why did restoring fuel in the [silent strips](sheet/SHADOW.md) sometimes prevent distant arrivals? Does early sideways spread affect which recovering cells are ignited next?
 
 [Earlier ring questions](ring/QUESTIONS.md)
