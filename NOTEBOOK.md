@@ -442,3 +442,7 @@ Follow-up on a copy after 180 s. Forty separate central waves with fuel restored
 ## 2026-12-29 · Curved traces and pulse pairs
 
 [Study 12](sheet/CURVE.md). A 1.1 s delay bent the mark. Crossings from either side strengthened the curved strip relative to separate taps. A flat probe showed no clear focus. A second tap after 5.6 s always produced local light but sometimes failed remotely. In all 47 of 72 matched comparisons with different remote outcomes, swapping only the initial q of the launch site exchanged both outcomes. The favourable history reversed between seeds. Two seeds and one finer rerun, with eight reads per field.
+
+## 2026-12-29 · Downstream transmission
+
+[Study 13](sheet/PASS.md). A rested threshold band changed arrival time without switching. Hold recovering fuel fixed and change only learned q in rows 15–25. Of 99 matched comparisons across delays, 31 passed only with training and none only without. Experiencing the histories sequentially on new seeds gave 7/12 versus 0/12 at 4.2 s. The exterior was restored. Intact controls failed before entry. No extra cell mechanism.

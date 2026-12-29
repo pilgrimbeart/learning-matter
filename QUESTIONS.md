@@ -18,6 +18,6 @@
 
 13. Does a third wave prevent an otherwise strong pair collision in the parity test? Would any local event reliably reveal the stored distinction?
 
-14. Can prior traffic control transmission of an already travelling pulse when its launch site is held fixed? Test for a downstream gate rather than a change in launch.
+14. Can an intact sheet leave a recovering region in the path of a wave while keeping the launch area ready, without the exterior reset of [Study 13](sheet/PASS.md)?
 
 [Earlier ring questions](ring/QUESTIONS.md)

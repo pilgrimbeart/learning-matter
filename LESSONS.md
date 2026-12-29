@@ -2,6 +2,7 @@
 
 ## Sheet
 
+- **Timing can become transmission.** In [a recovering band](sheet/PASS.md), previous traffic changed which waves passed after identical launches. Isolating the band required restoring the exterior.
 - **A local flash need not launch a wave.** In [the curved trace experiment](sheet/CURVE.md), exchanging one cell’s threshold transferred the second pulse’s success or failure between sheets.
 - **Crossing a trace can strengthen it.** After [one collision](sheet/SEED.md), waves crossing the mark increased the timing advantage of later waves travelling along it more than repeated trips along the mark did.
 - **Reading can rewrite the sheet.** [Forty isolated waves](sheet/WEATHER.md#can-a-single-wave-write) changed an experienced sheet much more than a fresh one. Shuffling the field preserved that effect while narrowing the first wave’s spread in corner arrival times.
