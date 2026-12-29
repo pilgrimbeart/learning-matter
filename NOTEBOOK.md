@@ -300,3 +300,107 @@ python3 play_movie.py
 ```
 
 All use the original Sheet at ±1% emitted noise and 80% update probability. Times in seconds, positions zero-based. Seeds 11 and 73 use 5 ms, 97 uses 2.5 ms. The learning-on check uses 101 and 137 at 5 ms and 179 at 2.5 ms. Training uses the stated seeds, fully recovering between episodes. Matched read seeds add 11000 for single strikes, 20000 for composition and additional training, 20100 for orientation probes and 30000 for doublets. Movies show the first seed in each group at 0.2 s intervals except composition (0.16 s) and masking (0.08 s). Quiet tails shown as blank. The learning rule adds sign × 0.01 × max(0, incoming − 4.5) on rising through 0.30 with clipping to [0.22,0.38]. All learning here uses negative sign except the slow barrier. The centre interventions change initial q only. Learning remains active for the fresh check.
+
+## 2026-12-28 · What counts as a pulse?
+
+Before running. Reproduce the 4.8 s triple firings with the original 11, 73 and 97 trials and compare 5.6 s. Predict that a counted ignition can consume fuel without ever emitting, so the third hit might be a retry, not a third outgoing front. Count three separate quantities per cell, ignition, reaching the start of the q ramp, and reaching its midpoint. Assign checks to the current ignition. Check the maximum number of radiating episodes far from the source. Save the complete event history of a representative three-hit cell. No changes to the material. In subsequent tests distinguish these signals from visible propagation.
+
+## 2026-12-28 · Can the second mark be read?
+
+Before running. In play_memory the new seam moved from x≈36 to x≈39. Test a read at both columns, y=30 and 50 (10 cells away from the original lane), using 5.6 s doublets. The earlier training points are at (18,18) and (18,62). The intermediate external pair at (3,40) and (69,40) should change response at x=39 versus x=36 depending on earlier history. Compare paired, alternating and absent history. Try both one and three intermediate pairings. No extra training at read sites. Predict partial discrimination as the seam is curved and narrows. Keep learning on throughout, including probes. Use matched noise. Record the second strike's strongest light and emission at four cardinal sites 15 cells away. Probe each on a fresh copy.
+
+## 2026-12-28 · From doublets to a rhythm
+
+Prediction before runs. The 4.8 and 5.6 s doublets passed after training. Repeating eight strikes might not give eight distant emissions because the sheet further out needs recovery time too. Try 3.2, 4.8, 5.6 and 6.4 s trains from the centre, compare paired versus blank with the fast rule on and matched noise. Check for remote failures, extra bursts, persistent emission after external input stops, and new marks. Use the four cardinal cells at radius 25, count distinct excursions into the emission ramp and ignition attempts separately. If a sheet keeps burning after the end, look for a rotating front before calling it a source.
+
+Rhythm check caught a numerical stopping error, 39.2 s rounded up before the eighth 5.6 s strike on a quiet sheet. Recompute that interval with an integer step comparison. No changes inside the cell.
+
+## 2026-12-28 · Is the earlier memory required at either end?
+
+In the chain experiment, three intermediate pairs after paired training produced 6/6 successes at column 39, versus 0/6 after alternating inputs. Column 36 showed the opposite effect with one exception. On fresh seeds retain only the old field within columns 10–26 and rows 37–43, or erase just that rectangle, before the intermediate inputs. The nearest input and probe are respectively 7 and 10 columns from the retained mark, beyond the coupling radius of 6. Predict that a lane-only copy still favours x=39. Use fixed y=30, compare blank and intact. Check timing sensitivity on the intact and blank sheets with gaps of 5.4 and 5.8 s as well as 5.6 s. Also read the old field without intermediate pairings.
+
+Seed 73 at 5.6 s had extra emissions after the last input. Extend the 5.6 s trials to 82 s after the last strike. Look for directional circulation versus isolated afterdischarges. Recording frames is observer-only.
+
+## 2026-12-28 · The after-run
+
+Eight strikes 5.6 s apart produced 21 emission onsets at the centre for seed 73 and activity through the 82 s observation tail. The other matched runs extinguished. Before replays, predict broken fronts and re-entry around a partly recovered region. Test with the same noise with further learning disabled, keeping only the central q, and deleting only that q. Also try stopping after four strikes and deterministic ±0.1 s offsets in the six middle strike times. Replicate on independent initial memories. Score any activity through a fixed 45 s after the last strike. All scores are censored at the cutoff. Compare spatial phase around local loops, not just centre counts.
+
+## 2026-12-28 · Pass a train over a memory without touching it
+
+Before running. Keep q fixed during the test to isolate prior learning. Use an edge as the only input. Explicitly reset any learned q within eight columns of the left edge, beyond light range. Present eight planar strikes from x=0, compare a horizontal fast strip along the path, its exact transpose across the path, and a blank. Try 5.6 and 6.0 s. Expect the ongoing cadence to be dominated by recovery at the edge, with the largest differences in arrival time. Look for failure or re-entry behind the front. Observe at the centre, x=72 and a line beyond the mark. Distinguish the effect of the input apparatus from the learned geometry.
+
+## 2026-12-28 · The branching marks
+
+After the train, several q maps show branches perpendicular to the original horizontal line. Before testing function, predict a faster arrival on the north or south side where more q changed. Replay the six intact histories exactly and verify the terminal field. Separate the pre-train mark, the field 10 seconds after the last strike (to allow a straight front to leave), and the terminal field 45 seconds after the last strike. In fresh, fully fuelled copies with no flame and q frozen, compare one central launch. Define north and south by y ≤ 30 and y ≥ 50. Measure over rows 4–6 and 74–76, columns 25–55. Keep the samples fixed irrespective of the maps. Compare final against the 10 s field, with and without new writes outside the central band. This is a causal intervention on q, not a way for a living sheet to clear its own activity.
+
+## 2026-12-28 · Can an unmodified site launch a return wave?
+
+The passing plane experiment showed an early arrival along the mark. Test whether a pair of boundary events can convert travel time into a new wave by allowing the second site different amounts of local recovery. Predict a window around 12.1 s for a single point at (0,40) followed by a single point at (80,40). Estimate based on roughly 6.9 s untrained travel, about 0.7 s advance along a strip, and 5.6 s recovery. Check 11.4 and 12.9 s, and a single strike. No further search. Compare along, transposed and blank q with learning frozen. Reset nine columns at both ends before testing to exclude old writing within coupling range of either strike. The arrival order and intervals are supplied externally, without a clock inside any cell. Score return by renewed emission at (0,40), and check the whole sheet. Use independent noise in readout.
+
+## 2026-12-28 · Live remote read, no surgery
+
+The two untouched edges relayed a second pulse in all three trials at 12.1 s only along the previously trained direction. Test genuine end-to-end trials with the original learning rule continuously enabled, no resetting q or fuel, no painted profiles, no transpose. Use identical input locations (0,40) and (80,40). Give four vertical pairs, four horizontal pairs, eight alternating singles using the vertical pair sites, or no training. Wait between training episodes for physical recovery. Vary strike order and test 12.1 s plus offsets ±0.15 s. Each read is an independent fork from the original history. Predict a return wave for vertical pairing, with other histories less likely to pass. Use four new training seeds and paired read noise. Count a return only when the original edge cell emits again. No tuning if it fails.
+
+## 2026-12-28 · Can the sheet remember who went first?
+
+Vertical pairing made the return work at 12.1 s in the first two fresh seeds. Try a continuous alternating sequence of opposite edge strikes every 12.1 s, with no reset or observation-dependent input. Both boundaries receive the same cadence. The first strike might suppress every other strike in an untrained sheet, preserving which side started. Omit the very first strike or the fifth, then supply the exact same schedule. Predict opposite directions on identical later inputs. Test the same sequences after vertical training, predicting two-way traffic. Check against a sheet with fixed q to separate dynamic memory from writing. Score a wave by the order of emission at x=20 and x=60, y=40 within each epoch. No internal clock or output relay.
+
+## 2026-12-28 · Switch direction with timing alone
+
+Fixed q and an alternating stream exhibited one-way propagation. Omitting the fifth stimulus switched direction. Try no omissions. On fresh uniform sheets use twelve alternating edge strikes spaced 12.1 s apart. Delay the fourth (right) by 0.9 s, which gives it more time to recover. The fifth should fail and the right should now win. Delay the ninth (left) by 0.9 s and expect reversal back. Also try delaying only the fourth, no delays, and both delays with independent uniform ±0.1 s jitter on all events except the first. These are shifts in individual times, not cumulative. Compare later events at identical times and common noise. No q changes allowed. One trial with a 15 s interruption before event seven (a suppressed left input) to separate driven memory from retained structure. No attempt to find narrow switching thresholds.
+
+## 2026-12-28 · Can the delay between two events select a later route?
+
+Move training to the perimeter. The sheet has no internal connections added. Pair the north and south midpoints four times with north leading by 1.6 s, synchronous, or south leading by 1.6 s. Relative to speed near 12 cells/s, expect the locus of meetings to shift roughly 10 cells at the middle and more at the edges. Probe east–west rows 28, 40 and 52 with the same 12.1 s interval in independent copies. Expect north-first to favour row 52, simultaneous row 40 and south-first row 28. Include blank. Compare after one pair and four pairs. No adjustment of row positions or timing after seeing data. Check whether the endpoint q values themselves changed. The strong criterion is exactly one successful route per history. Weak criterion is the predicted row having the earliest arrival. Each probe retains the same fast learning rule.
+
+## 2026-12-28 · Where is the decision?
+
+At 12.1 s the far edge q was 0.30 regardless of training, but it had recovered more fuel in the vertical-pair trials. A causal check. At 12.1 s exchange just the rightmost target cell's fuel between exact paired and blank copies, then deliver the same strike in both copies. Predict a return in the blank and failure in the paired sheet. Repeat moving only the surrounding eight-neighbourhood fuel available at the boundary, leaving the target unchanged. Expect no reversal. This is diagnostic laboratory surgery, never part of ordinary operation.
+
+## 2026-12-28 · Give the material both options
+
+The delayed-training cases allowed two routes each, and the synchronous case all three. Every four-pair history had the predicted fastest row. Apply two equal queries simultaneously at right-edge positions y=28,52 after a single left-centre strike, or after simultaneous strikes at those rows on the left. Keep the 12.1 s delay. Predict a local launch on the upper side for south-first training, lower for north-first, both for synchronous training, neither in a blank sheet. Score an inward neighbour at x=79 within 1 s of the right strikes, and measure first returning arrival at x=60 on each row. Late spread from the other site could reach a failed right input. No internal winner or global controller.
+
+## 2026-12-28 · Confirming four responses on fresh sheets
+
+Predictions fixed before confirmation. In the first twelve point-start trials (three seeds, four histories), simultaneous right strikes produced the expected four local launch patterns. Try four matched exposures at the same north and south sites in every condition. Separate control delivers all eight alternating with complete recovery, replacing the blank. Predict U for south leading by 1.6 s, D for north leading by 1.6 s, UD for simultaneous, neither for separated inputs. Use independent uniform offsets within ±0.1 s on the signed delay for each close pair and on the 12.1 s read delay, matched across histories. Five fresh seeds, including one at 2.5 ms. Test three successive reads with recovery, keeping all writing between reads. No q, fuel or random-state resets, time advance through quenched intervals via the same refill shortcut used in earlier experiments. Keep the 1 s neighbour definition. Check the first read separately. No corrective search.
+
+## 2026-12-28 · Two paths and just one read pulse
+
+The ordered pairs generated laterally displaced paths. Before testing, try training both orders four times each, alternating which pole leads by 1.6 s. Release just one pulse at the left midpoint. Expect the faster tips to meet again on the midline, possibly writing a new mark. Measure incremental q decrease in previously untouched cells in the strip x=50…75, y=37…43, downstream of the split. Compare blank and both single-order histories with the same number of inputs and reversed alternating order. Also try retaining only paired history outside the middle seven rows. This last control checks whether old midline changes are essential. Watch for failure rather than extending the search.
+
+## 2026-12-28 · Does the new path do anything?
+
+Two learned tracks gave 30–37 central cells changing by more than 0.001 from just one left launch (0–6 for single-order or empty training). Repeat that single launch 8 times with full recovery. Predict a third, central track will appear between them and accelerate later travel, possibly reducing the original lag between centre and flanks. Compare the late probe with a copy restoring only rows 37–43 to their pre-probe values, and with an independent copy retaining only new changes there on a blank sheet. Include empty, upper-only, lower-only, both and reverse training. Look at x=70 on the centre row, and compare rows 28 and 52. Probe from the same left midpoint, q frozen for timing. No fitting.
+
+## 2026-12-28 · Is the third mark a coincidence of two paths?
+
+One pulse left new writing on the middle row between two earlier paths. After eight probes removing those rows made little difference to travel from the original source in the first two seeds. Before further tests, use a factorial control. Take the same two-path field, erase the centre band in all four copies, retain the upper half, lower half, both or neither. Predict that a single left launch writes more in the centre with both than the sum from each alone. Test eight more precisely counted left launches from the original two-order histories and one-order controls (eight total, no extra first pulse). Read the resulting field by striking a fixed point at (60,40) twice with a 5.4 s gap. Compare zero prior left launches and eight. The mark could be too narrow to hit that address reliably. Use a matched copy at the same address. No adjustment of location after seeing results.
+
+## 2026-12-28 · Random rain
+
+No training pairs. Generate 480 independent uniformly distributed spacetime events on the 81-square sheet over 96 seconds, and use nested subsets of the first 12 or 96 events drawn before sorting. Compare uniformly fixed q and the existing fast rule, with identical positions, times and cell noise, then stop and watch for 45 s. Predict more writing with overlap but the possibility of too many strikes keeping cells refractory. Look for activity after the input ends, structure in the mark, and oversaturation. Compare central-probe traversal in rested copies of the final field. No location or angle chosen based on outcomes. This is a sample of three histories per rate, not a phase diagram.
+
+## 2026-12-28 · Is the pattern useful or is there simply more of it?
+
+Random input left ridges in q. Compare each 480-strike memory, a permutation of all its off-centre cells (same q histogram and original central q), and a uniform field with the same off-centre mean. Also transpose the original. Launch once from the centre. Expect shuffling to reduce directional variation on the radius-34 ring, without a confident prediction for mean speed. Compare the observed angle-dependent timing bias under transpose against the transposed bias. Use a matched blank and three permutations per field to separate the effect of geometry from mean and noise.
+
+## 2026-12-28 · Results of the overnight series
+
+[Full illustrated record with methods, GIFs, raw trials and reproduction instructions](sheet/OVERNIGHT.md). No changes to the underlying Sheet or fast learning rule.
+
+- [Four responses](sheet/OVERNIGHT.md#four-responses-to-the-same-test). All twenty fresh histories matched the prediction through three reads. Five independent seed groups. Different input positions and absolute delays remain open tests.
+- [Remote readout](sheet/OVERNIGHT.md#why-an-earlier-arrival-can-start-another-wave). Exchanging one target cell's fuel reversed the outcome. Beyond the timing window both histories passed or both failed.
+- [Timing switch](sheet/OVERNIGHT.md#timing-as-a-switch). Delaying two events reversed and restored wave direction with q fixed.
+- [After activity](sheet/OVERNIGHT.md#when-the-material-keeps-going). One case continued through 82 s of silence. Results varied across seeds. All third ignitions in the earlier two-strike puzzle were non-radiating.
+- [Composition](sheet/OVERNIGHT.md#when-one-wave-writes-between-two-memories). Two learned paths allowed one incoming front to write a third mark. The mark had a weak effect on the original probe's timing. Direct doublet readout succeeded in four of six cases.
+- [Random rain](sheet/OVERNIGHT.md#random-rain). Unstructured stimulation left ridges whose orientation affected travel.
+
+## 2026-12-28 · Is the timing tied to the size of the sheet?
+
+The four patterns survived jitter in the 81-square setup. Test 61 and 101 without changing the material. Scale positions geometrically, rows at 35% and 65%, edge sites at midpoints. Scale training lag by width in cells divided by 80. For each trained field, try the old 12.1 s read delay and 12.1 + (size − 81) / 12.3 s using the earlier untrained propagation speed. No adjustment after the run. Predict loss of selectivity at fixed timing and better results with compensation. Three fresh seeds per size, no jitter. Equal numbers of input strikes with complete recovery for separate controls. Leave learning on during readout. Mark this explicitly as a timing rule supplied to the apparatus.
+
+
+## 2026-12-29 · Size result
+
+[Fixed versus scaled timing](sheet/OVERNIGHT.md#changing-the-size). The smaller sheet always responded at both sites and the larger at neither with the original delay. The preselected travel adjustment recovered the four outcomes in 24/24 histories. The reference interval is still external.

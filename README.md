@@ -6,6 +6,16 @@ We want to know whether activity in a material can change how it responds next t
 
 [Play with the sheet](sheet/README.md) · [Research plan](PLAN.md) · [Lab notebook](NOTEBOOK.md) · [Lessons](LESSONS.md) · [Open questions](QUESTIONS.md)
 
+## New study · Can a wave read a memory from a distance?
+
+Give the north and south edges four strikes each. Change only the timing. After recovery, give every sheet the same three test inputs. Different histories produce **four different responses** at the right edge. All 20 fresh sheets gave the expected response on the first read and kept it for two more. They share five matched random seeds. The test geometry and timing were supplied.
+
+![Four histories and one common test](sheet/confirm.gif)
+
+The first wave crosses the learned structure. Its arrival time determines how much fuel is available when the next input reaches the far edge. Swapping the fuel in a single cell reversed a two-site test.
+
+[Read the illustrated study](sheet/OVERNIGHT.md) · [Timing as a switch](sheet/OVERNIGHT.md#timing-as-a-switch) · [One wave writes between two memories](sheet/OVERNIGHT.md#when-one-wave-writes-between-two-memories) · [Random rain](sheet/OVERNIGHT.md#random-rain)
+
 ## 1. Can a structure change a wave?
 
 Strike a vertical line once. On the right we painted a slower disc by raising q from 0.30 to 0.38. The sides of the front overtake the middle. At the probe five cells beyond the disc the centre arrives **0.73–0.78 s later** than in the uniform sheet. A probe 30 rows off centre sees no delay. This demonstrates steering by an imposed structure. We have yet to test focusing.

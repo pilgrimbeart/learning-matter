@@ -2,6 +2,11 @@
 
 ## Sheet
 
+- **Distinguish ignition from emission.** A recovering cell can ignite without producing light. All 200 apparent third ignitions in the doublet test were dark.
+- **A wave can read memory remotely.** A learned speed change alters arrival time, which determines local fuel recovery. At an unchanged far site this can decide whether a later strike launches another wave.
+- **A driven state can remember timing.** Under periodic stimulation, one delayed event can reverse the direction of later waves even with q fixed. Interrupted drive can erase that distinction.
+- **The spatial arrangement matters.** Shuffling q after random stimulation substantially reduced directional timing variation. [Experiments and controls](sheet/OVERNIGHT.md)
+
 - **When a cell looks matters.** At the head-on collision, peak light and light at ignition were poor discriminators. When the flame rose through its own emission threshold the contrast was much larger. The observer can see a line of high readings without the cell storing anything. [Measurements and controls](NOTEBOOK.md)
 - **Separate head start from speed.** Measure the gap at two distances. A stronger initial flame brought forward the first emission. Subsequent cells regenerated almost the same travelling wave.
 - **Separate a written pattern from a painted one.** An imposed patch of higher q slows the middle of a front. To claim memory we must show how waves write that patch and what a new probe can read after fuel recovers.

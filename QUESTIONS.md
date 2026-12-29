@@ -6,8 +6,8 @@
 4. Is there a second stable wave speed at fixed parameters, selectable by pulse spacing, front shape or the recovery state?
 5. Can two distinct polarities survive repeated regeneration without supplying another channel? A negative fluctuation around a resting level and a signed signal are separate hypotheses.
 6. Can a learned mark break a passing front and start or stop a [free spiral](NOTEBOOK.md#a-free-rotating-spiral) without a second external strike?
-
-7. Can a passing front interrogate a learned site without directly stimulating that cell? At 4.8 s some cells fired three times after just two inputs. Where and why?
-8. Can another wave use the three-cell displacement of the second mark?
+7. Can [four-way recall](sheet/OVERNIGHT.md#changing-the-size) use an internal reference wave in place of the externally supplied delay that depends on sheet size?
+8. Can one learned response write a lasting distinction in another part of an uninterrupted sheet without a specially positioned read stimulus?
+9. Can repeated reading change the remembered order? Which changes in q help, and which destroy the timing window?
 
 [Earlier ring questions](ring/QUESTIONS.md)
