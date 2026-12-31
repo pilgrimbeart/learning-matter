@@ -26,4 +26,6 @@
 
 17. Does the [second-generation timing gain](sheet/GENERATIONS.md) survive finer integration with stochastic updates held at a fixed physical rate? Can a comparable effect arise without externally erasing the parents?
 
+18. Can [reversal learning](sheet/REVERSAL.md) distinguish conflicting examples from isolated passing fronts using only local light and the existing state? Can a read preserve the memory while learning stays on?
+
 [Earlier ring questions](ring/QUESTIONS.md)

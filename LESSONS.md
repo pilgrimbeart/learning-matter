@@ -2,6 +2,7 @@
 
 ## Sheet
 
+- **Silence and traffic are different.** In [the reversal test](sheet/REVERSAL.md), discounting old evidence when a cell fires let the sheet change preference. Quiet left the memory intact. A passing wave could weaken it.
 - **A readout can disappear while stored differences remain.** After [five generations](sheet/GENERATIONS.md), the central timing advantage was gone. In longer 10 ms runs, most surviving differences were near the boundary.
 - **Erasure distinguishes reinforcement from new writing.** In [the erasure test](sheet/OFFSPRING.md), a later wave still arrived earlier after every original mark was removed. Distant changes reversed sides with illumination, but varied in sign.
 - **Fuel can time a stimulus locally.** [Just before re-ignition](sheet/PHASE.md), a cell can burn silently, flash without recruiting its neighbours, or change a distant arrival. A second ignition in one passing wave can cost the next wave its flash.

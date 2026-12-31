@@ -476,3 +476,7 @@ The detector lost 15 of 108 flashes over nine windows. A diagnostic veto of igni
 ## 2026-12-30 · Five generations of writing and erasure
 
 [Study 20](sheet/GENERATIONS.md) and [predictions](sheet/GENERATIONS_PLAN.md). Erase the union of both parent maps after each block, keeping only writes at previously blank sites. With eight waves after G1, mean central savings fell from 49.4 ms to 11.1 ms in G2 and zero in G5. With 32 throughout, four 10 ms histories saved 210.8 ms in G2, including 174.2 ms when only the original footprint was retained. Those sites were blank after G1. One 5 ms repeat saved just 8.3 ms in G2. Sustained exposure drove much of the interior to the q floor at 10 ms. No consistent central advantage by G4. A fixed checkerboard control also showed a transient G2 increase with 32 waves.
+
+## 2026-12-30 · Reversing the learned direction
+
+[Study 21](sheet/REVERSAL.md) and [predictions](sheet/REVERSAL_PLAN.md). A signed update around 4.5 left the old line reinforcing itself. Raising the light criterion with the existing mark (slope 25) gave a stored crossover after three conflicting examples at 10 ms and four or five at 5 ms. Frozen travel times switched after 3–5 and 5–6 lessons respectively. Ten alternating blocks on 3102 gave the latest axis a 200–300 ms lead. A fixed 25% loss per qualifying event plus positive writing also switched, and survived four isolated waves better. The 120 s passive half-life was too slow, but 25% passive loss per 15 s also switched. No change to prior studies or extra cell variables.
