@@ -2,6 +2,8 @@
 
 ## Sheet
 
+- **Timing can look like routing.** After [one tap](sheet/COMMON.md), a snapshot showed only the learned pair of endpoints lit. Every endpoint lit eventually. The snapshot became unreliable when the stimulus moved two cells or a competing line was present.
+
 - **A new memory can win while the old one fades at much the same rate.** In [the paired-wave test](sheet/SELECTIVE.md), most cells on the old line saw the same light from one source as from two. Exchanging the new strip alone reversed the measured preference.
 
 - **Silence and traffic are different.** In [the reversal test](sheet/REVERSAL.md), discounting old evidence when a cell fires let the sheet change preference. Quiet left the memory intact. A passing wave could weaken it.

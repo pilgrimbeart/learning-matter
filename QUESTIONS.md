@@ -26,6 +26,6 @@
 
 17. Does the [second-generation timing gain](sheet/GENERATIONS.md) survive finer integration with stochastic updates held at a fixed physical rate? Can a comparable effect arise without externally erasing the parents?
 
-18. Can [a stored route](sheet/SELECTIVE.md) make a single common stimulus launch a wave down the favoured path without an external comparison of two probe times? Can repeated reads preserve the mark indefinitely while conflicting collisions can still replace it?
+18. Can [one wave’s head start](sheet/COMMON.md) trigger a local event that prevents the slower route from firing, without an external clock or a second tap? Can repeated reads preserve the mark indefinitely while conflicting collisions can still replace it?
 
 [Earlier ring questions](ring/QUESTIONS.md)

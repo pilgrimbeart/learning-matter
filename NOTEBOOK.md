@@ -488,3 +488,11 @@ The detector lost 15 of 108 flashes over nine windows. A diagnostic veto of igni
 With the Study 21 map frozen, 365 of 396 observations on the old line had identical incoming light histories up to the update for paired waves and the nearer single. We varied the fraction lost on weak events. Zero loss hindered reversal and 25% rapidly washed out the old mark. We chose 5% on weak events and kept 25% on bright ones. Uniform 5% failed to switch in twelve pairs.
 
 Across six confirmation histories at 10 and 5 ms, twelve pairs switched the faster axis and 24 alternating taps left the original axis faster. At 10 ms the old strip retained 51% after pairs and 49% after twelve singles. Exchanging only the new strip including the intersection flipped all twelve diagnostic comparisons. Repeated reads with learning active still eroded the old line. The experimenter supplied the contacts, timing, diagnostic swaps and comparison of separate probe times. The cells used local light and q alone at the rising flame crossing.
+
+## 2026-12-31 · One tap and four observation points
+
+[Study 23](sheet/COMMON.md) · [Plan and controls](sheet/COMMON_PLAN.md)
+
+One central tap on a recovered Study 22 sheet, with learning on, reached every cell. At radius 14 a single line led by 256 ms on average, with both ends ahead of both alternatives in 18/18. Transposing q reversed the advantage. After perpendicular pairs the new axis led by only 56 ms. No exclusive route emerged.
+
+At 1.20–1.30 s all 18 first-line runs showed just the intended pair of observation cells emitting among the four. The midpoint worked on all 30 fresh centred read streams but only 8/30 after conflicting pairs. On entirely new training runs, the fixed time worked at centre in 8/8 and one cell away in 16/16, falling to 7/16 two cells away. The observation time and sites were external. No new cell mechanism was added.
