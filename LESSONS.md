@@ -2,6 +2,7 @@
 
 ## Sheet
 
+- **A missing local beat can coexist with a steady travelling wave.** In [the spiral experiment](sheet/TURN.md), a single extra tap suppressed one centre emission. The following wave arrived on time.
 - **Different directions can carry different rhythms.** In [thirty taps](sheet/RHYTHM.md), rotating the earlier training sites exchanged which detector followed almost every beat and which often skipped alternate beats.
 - **Light can cause a silent burn.** After [three point taps](sheet/SHADOW.md), the third wave runs between strips depleted by the second. Restoring fuel there can even prevent a distant arrival.
 - **A tap can be silent and still matter.** On the [intact sheet](sheet/QUIET.md), missing one fuel-consuming tap let one cell relay a whole wave.

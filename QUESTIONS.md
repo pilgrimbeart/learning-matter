@@ -20,6 +20,6 @@
 
 14. Why did restoring fuel in the [silent strips](sheet/SHADOW.md) sometimes prevent distant arrivals? Does early sideways spread affect which recovering cells are ignited next?
 
-15. What causes [long-lived activity](sheet/RHYTHM.md) to start and stop? Does the phase of a single extra tap determine whether a circulating wave survives?
+15. What causes [long-lived activity](sheet/RHYTHM.md) to start and stop? Does drift of the tip towards the boundary explain the end of the [2203 spiral](sheet/TURN.md)?
 
 [Earlier ring questions](ring/QUESTIONS.md)

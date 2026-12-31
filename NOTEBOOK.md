@@ -458,3 +458,7 @@ Follow-up on a copy after 180 s. Forty separate central waves with fuel restored
 ## 2026-12-29 · Thirty taps
 
 [Study 16](sheet/RHYTHM.md). With 3.2 s inputs an omission permits the next wave. At 4.5 s two equidistant sites show different rates that swap with the orientation of earlier training, including with ±100 ms jitter and the finer step. Seed 2203 at 10 ms, 5.6 s intervals, gave 52 centre returns after the final window and went dark 311.09 s after the last tap. Omit tap 15 and it went dark after 23.42 s. No long response in that seed at 5 ms. The continuing rhythm was slower than the input.
+
+## 2026-12-29 · One extra tap
+
+[Study 17](sheet/TURN.md). The 2203 spiral survived all 72 early taps for 24 s. One centre tap silenced the next centre emission and preserved the following arrival to within 10 ms in 12 matched future-noise checks. A late tap bought one turn in one trajectory but failed to replicate. No restart in 30 attempts after extinction. Different input histories mostly changed survival. No convincing evidence of two stable tempos.
