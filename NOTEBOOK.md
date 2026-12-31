@@ -480,3 +480,11 @@ The detector lost 15 of 108 flashes over nine windows. A diagnostic veto of igni
 ## 2026-12-30 · Reversing the learned direction
 
 [Study 21](sheet/REVERSAL.md) and [predictions](sheet/REVERSAL_PLAN.md). A signed update around 4.5 left the old line reinforcing itself. Raising the light criterion with the existing mark (slope 25) gave a stored crossover after three conflicting examples at 10 ms and four or five at 5 ms. Frozen travel times switched after 3–5 and 5–6 lessons respectively. Ten alternating blocks on 3102 gave the latest axis a 200–300 ms lead. A fixed 25% loss per qualifying event plus positive writing also switched, and survived four isolated waves better. The 120 s passive half-life was too slow, but 25% passive loss per 15 s also switched. No change to prior studies or extra cell variables.
+
+## 2026-12-31 · Where does contradictory evidence arrive?
+
+[Study 22](sheet/SELECTIVE.md) · [Plan and controls](sheet/SELECTIVE_PLAN.md)
+
+With the Study 21 map frozen, 365 of 396 observations on the old line had identical incoming light histories up to the update for paired waves and the nearer single. We varied the fraction lost on weak events. Zero loss hindered reversal and 25% rapidly washed out the old mark. We chose 5% on weak events and kept 25% on bright ones. Uniform 5% failed to switch in twelve pairs.
+
+Across six confirmation histories at 10 and 5 ms, twelve pairs switched the faster axis and 24 alternating taps left the original axis faster. At 10 ms the old strip retained 51% after pairs and 49% after twelve singles. Exchanging only the new strip including the intersection flipped all twelve diagnostic comparisons. Repeated reads with learning active still eroded the old line. The experimenter supplied the contacts, timing, diagnostic swaps and comparison of separate probe times. The cells used local light and q alone at the rising flame crossing.

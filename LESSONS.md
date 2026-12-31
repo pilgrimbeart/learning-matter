@@ -2,6 +2,8 @@
 
 ## Sheet
 
+- **A new memory can win while the old one fades at much the same rate.** In [the paired-wave test](sheet/SELECTIVE.md), most cells on the old line saw the same light from one source as from two. Exchanging the new strip alone reversed the measured preference.
+
 - **Silence and traffic are different.** In [the reversal test](sheet/REVERSAL.md), discounting old evidence when a cell fires let the sheet change preference. Quiet left the memory intact. A passing wave could weaken it.
 - **A readout can disappear while stored differences remain.** After [five generations](sheet/GENERATIONS.md), the central timing advantage was gone. In longer 10 ms runs, most surviving differences were near the boundary.
 - **Erasure distinguishes reinforcement from new writing.** In [the erasure test](sheet/OFFSPRING.md), a later wave still arrived earlier after every original mark was removed. Distant changes reversed sides with illumination, but varied in sign.
