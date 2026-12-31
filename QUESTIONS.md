@@ -24,6 +24,6 @@
 
 16. Can [the remote threshold changes](sheet/PHASE.md) be read after natural extinction without using the original centre again? Does double ignition cause late omissions in independently formed spirals?
 
-17. Can the [second generation of marks](sheet/OFFSPRING.md) write a third after its parent has been erased? Which features survive independent noise and a finer step?
+17. Does the [second-generation timing gain](sheet/GENERATIONS.md) survive finer integration with stochastic updates held at a fixed physical rate? Can a comparable effect arise without externally erasing the parents?
 
 [Earlier ring questions](ring/QUESTIONS.md)
