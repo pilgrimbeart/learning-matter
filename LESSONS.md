@@ -2,6 +2,7 @@
 
 ## Sheet
 
+- **Fuel can time a stimulus locally.** [Just before re-ignition](sheet/PHASE.md), a cell can burn silently, flash without recruiting its neighbours, or change a distant arrival. A second ignition in one passing wave can cost the next wave its flash.
 - **A missing local beat can coexist with a steady travelling wave.** In [the spiral experiment](sheet/TURN.md), a single extra tap suppressed one centre emission. The following wave arrived on time.
 - **Different directions can carry different rhythms.** In [thirty taps](sheet/RHYTHM.md), rotating the earlier training sites exchanged which detector followed almost every beat and which often skipped alternate beats.
 - **Light can cause a silent burn.** After [three point taps](sheet/SHADOW.md), the third wave runs between strips depleted by the second. Restoring fuel there can even prevent a distant arrival.

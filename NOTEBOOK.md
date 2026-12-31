@@ -462,3 +462,9 @@ Follow-up on a copy after 180 s. Forty separate central waves with fuel restored
 ## 2026-12-29 · One extra tap
 
 [Study 17](sheet/TURN.md). The 2203 spiral survived all 72 early taps for 24 s. One centre tap silenced the next centre emission and preserved the following arrival to within 10 ms in 12 matched future-noise checks. A late tap bought one turn in one trajectory but failed to replicate. No restart in 30 attempts after extinction. Different input histories mostly changed survival. No convincing evidence of two stable tempos.
+
+## 2026-12-29 · Tapping just before re-ignition
+
+[Study 18](sheet/PHASE.md) and [predictions](sheet/PHASE_PLAN.md). Seed 2203, 10 ms, one-shot fuel trigger at the centre of the moving spiral. At 40% the centre missed its beat. At 42% it lit early with little effect elsewhere. At 48% it changed hundreds of other arrivals. The fresh-sheet timing test also worked at 5 ms. On the spiral the 48% tap delayed a detector ten cells away in 12 matched future streams. Suppressing premature ignitions on the detector side reduced the delay. Swapping q fields after the first pass preserved most of it. One stored difference nevertheless caused many further q changes. The test originally counted beyond radius six, then excluded the full square support of direct light.
+
+The detector lost 15 of 108 flashes over nine windows. A diagnostic veto of ignitions below 20% fuel at this one cell recovered ten. Ignoring just one tick recovered none in aggregate. A separate disc near the edge stopped the rotation in all eight fresh streams at one particular time. This is still one spiral history.

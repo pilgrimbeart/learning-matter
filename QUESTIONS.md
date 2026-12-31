@@ -22,4 +22,6 @@
 
 15. What causes [long-lived activity](sheet/RHYTHM.md) to start and stop? Does drift of the tip towards the boundary explain the end of the [2203 spiral](sheet/TURN.md)?
 
+16. Can [the remote threshold changes](sheet/PHASE.md) be read after natural extinction without using the original centre again? Does double ignition cause late omissions in independently formed spirals?
+
 [Earlier ring questions](ring/QUESTIONS.md)
