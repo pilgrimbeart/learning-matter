@@ -6,6 +6,12 @@ We start with a ring and then explore a sheet of identical cells. Each cell has 
 
 [Play with the sheet](sheet/README.md) · [Research plan](PLAN.md) · [Lab notebook](NOTEBOOK.md) · [Lessons](LESSONS.md) · [Open questions](QUESTIONS.md)
 
+## [Future work and proposed experiments](FUTURE.md)
+
+**Next experiment — can the early wave stop the late one?** In [Study 23](sheet/COMMON.md) one learned path gets a head start, but the wave still spreads everywhere. [Test whether the first arrival can block the other route](FUTURE.md#next-experiment--can-the-early-wave-stop-the-late-one) with one tap and no external clock.
+
+Then test [whether reading can spare a memory](FUTURE.md#then-test-memory-under-use) and [whether one memory can write another](FUTURE.md#then-test-whether-one-memory-can-write-another). The roadmap also covers [sequence recall, missing events, spirals and wave physics](FUTURE.md#other-experiments-on-the-sheet) and [unfinished ring experiments](FUTURE.md#earlier-ring-experiments).
+
 ## Studies
 
 | In motion | Study |

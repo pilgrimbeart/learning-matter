@@ -1,5 +1,7 @@
 # Open questions
 
+See [Future work](FUTURE.md) for proposed experiments, controls and the order to try them.
+
 1. Does the light measured when flame reaches q distinguish a collision from a single curved front? Shift the meeting point with a delayed strike and compare against a single front through the slow disc.
 2. How much mismatch in probe timing can the [two-patch comparison](NOTEBOOK.md#two-patches-can-turn-orientation-into-a-collision-position) tolerate? Can the [single-sheet arrival order](NOTEBOOK.md#one-input-two-learned-regions) cause a local decision without a second sheet?
 3. Can gradients focus excitation strongly enough to start an independent pulse?
